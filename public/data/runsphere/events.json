@@ -1,668 +1,15 @@
 {
- "generatedAt": "2026-11-23T09:22:04+00:00",
- "windowStart": "2026-11-23",
- "windowEnd": "2027-12-23",
+ "generatedAt": "2026-11-30T10:07:02+00:00",
+ "windowStart": "2026-11-30",
+ "windowEnd": "2027-12-28",
  "sources": {
-  "iFinish": 78,
-  "IndiaRunning": 127,
+  "iFinish": 69,
+  "IndiaRunning": 123,
   "MarathonMitra": 100,
   "FatMarathoner": 180,
   "Curated": 42
  },
  "events": [
-  {
-   "id": "fm-lokmat-mahamarathon-kolhapur-2026-2026",
-   "name": "Lokmat MahaMarathon Kolhapur 2026",
-   "date": "2026-11-16",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Kolhapur",
-   "venue": "Kolhapur, Maharashtra",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-wnc-navy-half-marathon-mumbai-2026-2026",
-   "name": "WNC Navy Half Marathon Mumbai 2026",
-   "date": "2026-11-21",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Mumbai",
-   "venue": "Mumbai, Maharashtra",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-bengaluru-half-marathon-2026",
-   "name": "Bengaluru Half Marathon 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Bengaluru",
-   "venue": "Bengaluru, Karnataka",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-bhubaneswar-half-marathon-2026",
-   "name": "Bhubaneswar Half Marathon 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Bhubaneswar",
-   "venue": "Bhubaneswar, Odisha",
-   "country": "India",
-   "region": "India - East & North-East",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-erode-marathon-5th-edition-2026",
-   "name": "Erode Marathon 5th Edition 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Erode",
-   "venue": "Erode, Tamil Nadu",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-federal-bank-pune-marathon-2026-2026",
-   "name": "Federal Bank Pune Marathon 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Pune",
-   "venue": "Pune, Maharashtra",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-jodhpur-marathon-2026",
-   "name": "Jodhpur Marathon 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Jodhpur",
-   "venue": "Jodhpur, Rajasthan",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "kaveri-trail-2026",
-   "name": "Kaveri Trail Marathon 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Srirangapatna",
-   "venue": "Near Ranganthittu Bird Sanctuary, Srirangapatna, Karnataka",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Trail",
-   "distances": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "categories": [
-    "42.2km Run",
-    "21.1km Run",
-    "10km Run",
-    "5km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "NEB Sports",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": "https://mysamay.in/public/event/info/425ed83a-c1a7-42af-88a9-40a86791e0e7%3Fcmeta%3D5X9k1Xe6JV",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/kaveri-trail-marathon-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-10-25",
-   "causes": []
-  },
-  {
-   "id": "fm-ludhiana-half-marathon-2026",
-   "name": "Ludhiana Half Marathon 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Ludhiana",
-   "venue": "Ludhiana, Punjab",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-malnad-ultra-2026",
-   "name": "Malnad Ultra 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Mallanduru",
-   "venue": "Mallanduru, Karnataka",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Trail / Ultra",
-   "distances": [
-    50.0,
-    100.0
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-mysuru-marathon-2026",
-   "name": "Mysuru Marathon 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Mysuru",
-   "venue": "Mysuru, Karnataka",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-namma-run-coimbatore-2026-2026",
-   "name": "Namma Run Coimbatore 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Coimbatore",
-   "venue": "Coimbatore, Tamil Nadu",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    1.0,
-    2.0,
-    3.0,
-    5.0,
-    10.0
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ifinish-NCAD26",
-   "name": "National Cancer Awareness Day Run 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": "2026-11-29",
-   "city": "Hyderabad",
-   "venue": "Anywhere In India",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Virtual",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": 699,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Sports Zone Events",
-   "regOpens": "2026-11-19",
-   "regCloses": "2026-11-28",
-   "status": "Concluded",
-   "regLink": "https://www.ifinish.in/running/NCAD26",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/NCAD26"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": [
-    "Health",
-    "Awareness"
-   ]
-  },
-  {
-   "id": "fm-rourkela-half-marathon-2026",
-   "name": "Rourkela Half Marathon 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Rourkela",
-   "venue": "Rourkela, Odisha",
-   "country": "India",
-   "region": "India - East & North-East",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "fm-yashoda-half-marathon-4-0-2026",
-   "name": "Yashoda Half Marathon 4.0 2026",
-   "date": "2026-11-22",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Ghaziabad",
-   "venue": "Ghaziabad, Uttar Pradesh",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Concluded",
-   "regLink": null,
-   "entry": null,
-   "sources": [
-    {
-     "name": "FatMarathoner calendar",
-     "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-brute-basar-60-ultra-trail",
-   "name": "BRUTE Basar 6.0: Ultra Trail",
-   "date": "2026-11-27",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Basar",
-   "venue": "Basar, Arunachal Pradesh, India",
-   "country": "India",
-   "region": "India - East & North-East",
-   "discipline": "Trail / Ultra",
-   "distances": [
-    5.0,
-    10.0,
-    30.0,
-    50.0
-   ],
-   "categories": [
-    "5km Run",
-    "10km Run",
-    "30km Run",
-    "50km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Run-Monks",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://zenmountain.in/event/brute-basar/",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/brute-basar-60-ultra-trail"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-seniorcitizenwellnessprogramnavimumbai27thnovember2026-19350",
-   "name": "Senior citizen wellness program - Navi Mumbai- 27th November 2026",
-   "date": "2026-11-27",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Jewel of Navi Mumbai, Sector 26",
-   "venue": "Jewel of Navi Mumbai (JNM), Sector 26, Nerul, Navi Mumbai, Maharashtra 400706, India, Maharashtra",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [],
-   "categories": [
-    "Yoga & Laughter Club"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/seniorcitizenwellnessprogramnavimumbai27thnovember2026-19350",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/seniorcitizenwellnessprogramnavimumbai27thnovember2026-19350"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/seniorcitizenwellnessprogramthane13thnovember2026-40016"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
   {
    "id": "fm-nirmal-bang-malad-walkathon-7-0-2026",
    "name": "Nirmal Bang Malad Walkathon 7.0 2026",
@@ -686,7 +33,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -697,46 +44,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-run_and_kickboxing_at_indiranagar_32579",
-   "name": "Run and Kickboxing at Indiranagar",
-   "date": "2026-11-28",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "HAL 2nd Stage",
-   "venue": "2nd Floor, 764, 100 Feet Rd, HAL 2nd Stage, Domlur, Indiranagar, Bengaluru, Karnataka 560008, India, Karnataka",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    2.5,
-    5.0
-   ],
-   "categories": [
-    "2.5K Fun Run",
-    "5K Fun Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/run_and_kickboxing_at_indiranagar_32579",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/run_and_kickboxing_at_indiranagar_32579"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -760,7 +68,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -771,216 +79,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-wesnessrun2mingleblr-24866",
-   "name": "WESNESS RUN2MINGLE BLR",
-   "date": "2026-11-28",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Sector 4",
-   "venue": "V Plaza, 14th Main Rd, opp. BDA Complex, Sector 4, HSR Layout, Bengaluru, Karnataka 560102, India, Karnataka",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    3.0
-   ],
-   "categories": [
-    "WESNESS RUN2MINGLE- 3k"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/wesnessrun2mingleblr-24866",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/wesnessrun2mingleblr-24866"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-ahmedabad-marathon-adani-2026",
-   "name": "Ahmedabad Marathon (Adani) 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Ahmedabad",
-   "venue": "Marathon Holding Area, Paldi, Ahmedabad, Gujarat, India",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "5km Run",
-    "10km Run",
-    "21.097km Run",
-    "42.195km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Ahmedabad Marathon (Adani)",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "http://www.ahmedabadmarathon.com",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/ahmedabad-marathon-adani-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-armed-forces-flag-day-run-darjeeling-2026",
-   "name": "Armed Forces Flag Day Run – Darjeeling 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Darjeeling",
-   "venue": "Chowrasta, Darjeeling",
-   "country": "India",
-   "region": "India - East & North-East",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "10km Run",
-    "5km Run",
-    "3km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Zila Sainik Board, Darjeeling",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://athlenic.com/affdrdrj26",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/armed-forces-flag-day-run-darjeeling-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-bargarh-half-marathon-2026",
-   "name": "BARGARH HALF MARATHON 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "",
-   "venue": "Bargarh, Odisha",
-   "country": "India",
-   "region": "India - East & North-East",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21.1km Run",
-    "10km Run",
-    "5km Run",
-    "3km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Happy Feet Foundation",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://ironmonk.fit/bargarhhalfmarathon.php",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/bargarh-half-marathon-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-baramati-power-marathon-2026",
-   "name": "Baramati Power Marathon 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Baramati",
-   "venue": "Railway Station Ground, Baramati, Maharashtra, India",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "categories": [
-    "5km Run",
-    "10km Run",
-    "21km Run",
-    "42km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Baramati Sports Foundation",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://konfhub.com/baramati-power-marathon2026",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/baramati-power-marathon-2026"
-    },
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/baramati-power-marathon-2026-1"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -1005,7 +104,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -1016,129 +115,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ifinish-BHM_2026",
-   "name": "Bidar Half Marathon 2.0",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Bidar",
-   "venue": "Nehru Stadium, Bidar.",
-   "country": "India",
-   "region": "India - Other",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": 350,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Global Pinnacle foundations",
-   "regOpens": "2026-10-30",
-   "regCloses": "2026-11-26",
-   "status": "Closing Soon",
-   "regLink": "https://www.ifinish.in/running/BHM_2026",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/BHM_2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-chennai-half-marathon-2026",
-   "name": "CHENNAI HALF MARATHON 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Chennai",
-   "venue": "Island Grounds, Park Town, Chennai",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "5km Run",
-    "10km Run",
-    "21km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "NEB Sports Pvt Ltd",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://mysamay.in/public/event/info/fea9ecc8-af79-46b4-baa1-0e521341da4b",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/chennai-half-marathon-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-capital-small-finance-bank-one-race-jalandhar-half-marathon",
-   "name": "Capital Small Finance Bank ONE RACE Jalandhar Half Marathon",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Jalandhar",
-   "venue": "Guru Gobind Singh Stadium, Jalandhar, Punjab",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21.1km Run",
-    "10km Run",
-    "5km Run",
-    "3km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Running & Entertainment Media (R.E.M.)",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://www.citywoofer.com/e/capital-small-finance-bank-one-race-jalandhar-half-marathon",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/capital-small-finance-bank-one-race-jalandhar-half-marathon"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -1163,7 +140,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -1174,7 +151,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -1200,7 +177,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -1211,307 +188,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ifinish-Neonrun26",
-   "name": "Delhi Neon Run",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Delhi",
-   "venue": "The Omaxe State,Sector-19B,Dwarka",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    2.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21.1km Run",
-    "10km Run",
-    "5km Run",
-    "2km Run",
-    "2KM-NEON FUN RUN(NON-TIMED RUN)",
-    "5KM-NEON FITNESS RUN(TIMED)",
-    "10KM-NEON EMPOWER RUN(TIMED)",
-    "21.1KM-NEON LEGENDS RUN(TIMED)"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Splash International Group",
-   "regOpens": "2026-09-29",
-   "regCloses": "2026-11-27",
-   "status": "Closing Soon",
-   "regLink": "https://www.ifinish.in/running/Neonrun26",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/Neonrun26"
-    },
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/delhi-neon-run-2026"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/delhi_neon_run_30225"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-dombivlikar-friendship-run-2026-3rd-edition",
-   "name": "Dombivlikar Friendship Run 2026 – 3rd Edition",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Dombivli",
-   "venue": "Dombivli Gymkhana, Dombivli, MIDC Phase 1, Dombivli East, Kalyan, Maharashtra, India",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    1.6,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21.1km Run",
-    "10km Run",
-    "5km Run",
-    "1.6km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Kalyan Dombivli Runners",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://marathonmitra.com/events/dombivlikar-friendship-run-2026-3rd-edition",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/dombivlikar-friendship-run-2026-3rd-edition"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ifinish-ERun26",
-   "name": "Ethnic Run 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Hyderabad",
-   "venue": "Rajeev Nagar",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    2.0,
-    3.0,
-    5.0
-   ],
-   "categories": [],
-   "priceFrom": 299,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "sujatha suravae",
-   "regOpens": "2026-10-09",
-   "regCloses": "2026-11-27",
-   "status": "Closing Soon",
-   "regLink": "https://www.ifinish.in/running/ERun26",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/ERun26"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-footprints-2026",
-   "name": "FOOTPRINTS 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Bengaluru",
-   "venue": "Camillian Pastoral Health Centre, Snehadaan Campus, Sarjapur Road, Bengaluru",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "10km Run",
-    "5km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "RISHI Foundation",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://formbuilder.ccavenue.com/live/karnataka-bank/rishi-foundation-4/registration-form-10",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/footprints-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-stayfree_goflorun_29082",
-   "name": "GoFloRun - Edition 3 - Women only Run",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Nityanand Nagar",
-   "venue": "702, KC Marg, Nityanand Nagar, Reclamation, Bandra West, Mumbai, Maharashtra 400050, India, Maharashtra",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    1.0,
-    3.0,
-    5.0
-   ],
-   "categories": [
-    "1KM RUN UNTIMED",
-    "3KM RUN UNTIMED",
-    "3KM RUN TIMED",
-    "5KM RUN TIMED"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/stayfree_goflorun_29082",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/stayfree_goflorun_29082"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-guwahati-marathon-2026",
-   "name": "Guwahati Marathon 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Guwahati",
-   "venue": "Sarusajai Sports Complex, Guwahati",
-   "country": "India",
-   "region": "India - East & North-East",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "42.195km Run",
-    "21.097km Run",
-    "10km Run",
-    "5km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Paper Mache Pvt Ltd",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://www.district.in/events/guwahati-marathon-nov28-2026-buy-tickets",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/guwahati-marathon-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-healthon-half-marathon-2026-gorakhpur",
-   "name": "HEALTHON HALF MARATHON 2026 – GORAKHPUR",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "",
-   "venue": "Deen Dayal Upadhyaya Gorakhpur University,Gorakhpur, Uttar Pradesh",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21km Run",
-    "10km Run",
-    "5km Run",
-    "3km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Jagran Prakashan Limited",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://inexthealthon.com/index.php#register-section",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/healthon-half-marathon-2026-gorakhpur"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -1536,7 +213,7 @@
    "organizer": "Hyderabad Runners Society",
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -1578,7 +255,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -1589,104 +266,17 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "ir-internationalmensdayhealthrun2026-49269",
-   "name": "International Mens Day Health Run 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Anywhere",
-   "venue": "",
-   "country": "India",
-   "region": "India - Other",
-   "discipline": "Virtual",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "5Km Run",
-    "3Km Run",
-    "10Km Run",
-    "21 KM HALF MARATHON RUN"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/internationalmensdayhealthrun2026-49269",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/internationalmensdayhealthrun2026-49269"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-jbg-kolkata-marathon-2026",
-   "name": "JBG Kolkata Marathon 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Kolkata",
-   "venue": "Red Road, Maidan, Kolkata",
-   "country": "India",
-   "region": "India - East & North-East",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "3km Run",
-    "5km Run",
-    "10km Run",
-    "21.1km Run",
-    "42.195km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Sportiz, presented by the Jai Balaji Group",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://allevents.in/kolkata/jbg-kolkata-marathon-2026-tickets/80003108113646",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/jbg-kolkata-marathon-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-joyathon-2026-a-kids-run-festival",
-   "name": "JOYATHON 2026 – A KIDS RUN FESTIVAL",
+   "id": "fm-joyathon-kids-run-festival-2026-2026",
+   "name": "Joyathon Kids Run Festival 2026",
    "date": "2026-11-29",
    "dateTBC": false,
    "endDate": null,
    "city": "Mumbai",
-   "venue": "Kala Ghoda, South Mumbai, Maharashtra",
+   "venue": "Mumbai, Maharashtra",
    "country": "India",
    "region": "India - West",
    "discipline": "Road",
@@ -1695,25 +285,17 @@
     3.0,
     5.0
    ],
-   "categories": [
-    "1.5km Run",
-    "3km Run",
-    "5km Run"
-   ],
+   "categories": [],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": "Little Joys",
+   "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://www.district.in/events/joyathon-by-little-joys-buy-tickets",
+   "status": "Concluded",
+   "regLink": null,
    "entry": null,
    "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/joyathon-2026-a-kids-run-festival"
-    },
     {
      "name": "FatMarathoner calendar",
      "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
@@ -1721,7 +303,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -1747,7 +329,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -1758,142 +340,20 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "mm-lokmat-mahamarathon-season-10-maha-mumbai-thane",
-   "name": "LOKMAT MAHAMARATHON SEASON 10 – MAHA MUMBAI (THANE)",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Thane",
-   "venue": "Helipad Ground, Behind Smt. Sulochnadevi Singhania School, Opp. Jain Traders, Jeke Gram, Pokharan Road No. 1, Thane (W)",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21km Run",
-    "10km Run",
-    "5km Run",
-    "3km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Lokmat Media Pvt. Ltd.",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://registration.eventforce.ai/event/46/lokmat-mahamarathon-season-10-mumbai",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/lokmat-mahamarathon-season-10-maha-mumbai-thane"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-lake_run_and_coffee_rave__hsr_28436",
-   "name": "Lake Run and Coffee Rave - HSR",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Agara Village",
-   "venue": "3, Agara Lake Trail, near Cafe Coffee Day - Ramesh Plaza, HSR Layout, Agara Village, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102, India, Karnataka",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    2.5,
-    10.0
-   ],
-   "categories": [
-    "2.5K Fun Run",
-    "5KFun Run",
-    "10K Fun Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/lake_run_and_coffee_rave__hsr_28436",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/lake_run_and_coffee_rave__hsr_28436"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-miles-for-change-2026",
-   "name": "Miles For Change 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Mumbai",
-   "venue": "Lokhandwala, Andheri West, Mumbai",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "5km Run",
-    "10km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Leo Multiple District 3231",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://registrations.indiarunning.com/miles_for_change_30938",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/miles-for-change-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-mussoorie-ultra-2nd-edition-2026",
-   "name": "Mussoorie Ultra 2nd Edition 2026",
+   "id": "fm-mussoorie-ultra-2026",
+   "name": "Mussoorie Ultra 2026",
    "date": "2026-11-29",
    "dateTBC": false,
    "endDate": null,
    "city": "Mussoorie",
-   "venue": "The Fern Brentwood Resort Mussoorie, Kulri, Picture Palace, The Mall Road, Mussoorie, Uttarakhand, India 248179",
+   "venue": "Mussoorie, Uttarakhand",
    "country": "India",
    "region": "India - North",
-   "discipline": "Ultra (Road)",
+   "discipline": "Trail / Ultra",
    "distances": [
     3.0,
     5.0,
@@ -1902,27 +362,17 @@
     42.2,
     50.0
    ],
-   "categories": [
-    "5km Run",
-    "10km Run",
-    "21.1km Run",
-    "42.2km Run",
-    "50km Run"
-   ],
+   "categories": [],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": "PikuSports Entertainment Pvt. Ltd",
+   "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://www.citywoofer.com/e/mussoorie-ultra-2nd-edition",
+   "status": "Concluded",
+   "regLink": null,
    "entry": null,
    "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/mussoorie-ultra-2nd-edition-2026"
-    },
     {
      "name": "FatMarathoner calendar",
      "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
@@ -1930,460 +380,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-nationalcancerawarenessdayrun2026-49299",
-   "name": "National Cancer Awareness Day Run 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Anywhere",
-   "venue": "",
-   "country": "India",
-   "region": "India - Other",
-   "discipline": "Virtual",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "3Km Run",
-    "5Km Run",
-    "21 KM HALF MARATHON RUN",
-    "10Km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/nationalcancerawarenessdayrun2026-49299",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/nationalcancerawarenessdayrun2026-49299"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": [
-    "Health",
-    "Awareness"
-   ]
-  },
-  {
-   "id": "ifinish-Nashik_2026",
-   "name": "News18 Run Maharashtra - Nashik",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Nashik",
-   "venue": "Hutatma Anant Kanhere Maidan,  Nashik",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    2.0,
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "10km Run",
-    "5km Run",
-    "2km Run",
-    "2KM Run",
-    "5KM Fun Run",
-    "5K Timed Run",
-    "10KM Timed Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "TE SPORTS FITNESS",
-   "regOpens": "2026-10-17",
-   "regCloses": "2026-11-26",
-   "status": "Closing Soon",
-   "regLink": "https://www.ifinish.in/running/Nashik_2026",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/Nashik_2026"
-    },
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/news18-run-maharahtra-2026-nashik-edition"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/news18_run_maharashtra__nashik_60411"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ifinish-Nirmal_2026",
-   "name": "Nirmal Bang Malad Walkathon 7.0",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Mumbai",
-   "venue": "malad",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Walk",
-   "distances": [
-    3.0,
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "3km Run",
-    "5km Run",
-    "10km Run",
-    "5Km Student Walk",
-    "MW 10K Run",
-    "MW 5K Walk",
-    "MW 3K Walk",
-    "MW 3k Saree Walk",
-    "3Km Student Walk"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Vision Sports Reconnect Pvt Ltd",
-   "regOpens": "2026-09-07",
-   "regCloses": "2026-11-26",
-   "status": "Closing Soon",
-   "regLink": "https://www.ifinish.in/running/Nirmal_2026",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/Nirmal_2026"
-    },
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/nirmal-bang-malad-walkathon-70"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/nirmalbangmaladwalkathon70-23116"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-run-for-child-health-2026",
-   "name": "Run for child health 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Hyderabad",
-   "venue": "Gachibowli Stadium, Mushroom Rock Road, Gachibowli, Hyderabad",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "10km Run",
-    "5km Run",
-    "3km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "SAHARA Health & Development Society",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://konfhub.com/run-for-child-health-2026",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/run-for-child-health-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": [
-    "Health"
-   ]
-  },
-  {
-   "id": "ir-runfortheoceanvirtualchallenge-73655",
-   "name": "Run for the Ocean Virtual Challenge",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Anywhere",
-   "venue": "",
-   "country": "India",
-   "region": "India - Other",
-   "discipline": "Virtual",
-   "distances": [
-    10.0
-   ],
-   "categories": [
-    "10 KM Medal Challenge"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/runfortheoceanvirtualchallenge-73655",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/runfortheoceanvirtualchallenge-73655"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "mm-sandhya-marines-vizag-marathon-2026-5th-edition",
-   "name": "SANDHYA MARINES VIZAG MARATHON 2026 – 5TH EDITION",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Visakhapatnam",
-   "venue": "MGM Park and Beach Road, Visakhapatnam, Andhra Pradesh",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1,
-    32.2
-   ],
-   "categories": [
-    "32.18km Run",
-    "21.1km Run",
-    "10km Run",
-    "5km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Vizag Runners Society",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://www.ifinish.in/running/SMVM26",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/sandhya-marines-vizag-marathon-2026-5th-edition"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-sbi-green-marathon-bhopal-2026-season-7",
-   "name": "SBI GREEN MARATHON BHOPAL 2026 – SEASON 7",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Bhopal",
-   "venue": "Tatya Tope Stadium, Bhopal, Madhya Pradesh",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21.1km Run",
-    "10km Run",
-    "5km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "SBI and Mirchi",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://www.citywoofer.com/e/sbi-green-marathon-s7-bhopal",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/sbi-green-marathon-bhopal-2026-season-7"
-    },
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/sbi-green-marathon-chandigarh-2026-season-7"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "mm-sikkim-manipal-university-sikkim-soldierathon-30-2026",
-   "name": "SIKKIM MANIPAL UNIVERSITY SIKKIM SOLDIERATHON 3.0 – 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Gangtok",
-   "venue": "Paljor Stadium, Gangtok, Sikkim",
-   "country": "India",
-   "region": "India - East & North-East",
-   "discipline": "Road",
-   "distances": [
-    1.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21km Run",
-    "10km Run",
-    "5km Run",
-    "1km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Indian Army",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://www.fitistan.com/events/e/sikkim-soldierathon-3-2026",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/sikkim-manipal-university-sikkim-soldierathon-30-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": [
-    "Armed forces welfare"
-   ]
-  },
-  {
-   "id": "mm-stayfree-goflorun-2026-3rd-edition",
-   "name": "STAYFREE GOFLORUN 2026 – 3RD EDITION",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Mumbai",
-   "venue": "Wings Sports Center, Mumbai, Maharastra",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    1.0,
-    3.0,
-    5.0
-   ],
-   "categories": [
-    "5km Run",
-    "3km Run",
-    "1km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Stayfree",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://in.bookmyshow.com/sports/goflorun-edition-3-women-only/ET00511647",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/stayfree-goflorun-2026-3rd-edition"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-saishree-vitalife-wellnessvista-run-3rd-edition",
-   "name": "SaiShree VitaLife WellnessVista Run – 3rd Edition",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Pune",
-   "venue": "Shankar Kalat Nagar, Wakad, Pune, Pimpri-Chinchwad, India,",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "10km Run",
-    "5km Run",
-    "3km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "RunBuddies Club",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://host.runbuddies.club/event/saishree-vitalife-wellnessvista-run-2026-3rd-edition?utm_source=runbuddies",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/saishree-vitalife-wellnessvista-run-3rd-edition"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -2408,7 +405,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -2419,82 +416,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-the_next_big__2k_family_walk_14566",
-   "name": "THE NEXT BIG - 2K FAMILY WALK",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "SIDCO",
-   "venue": "5th Cross St, SIDCO, Urbanrise, Thirumazhisai, Chennai, Tamil Nadu 600124, India, Tamil Nadu",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Walk",
-   "distances": [
-    2.0
-   ],
-   "categories": [
-    "2KM FAMILY WALK"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/the_next_big__2k_family_walk_14566",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/the_next_big__2k_family_walk_14566"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ifinish-FTR2026",
-   "name": "The Forest Trail Run 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Hyderabad",
-   "venue": "Bhagyanagara Nandanavanam, Narapally (Waranga",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Trail",
-   "distances": [
-    5.0,
-    10.0,
-    16.0,
-    24.0
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Uppal Runners",
-   "regOpens": "2026-09-15",
-   "regCloses": "2026-11-26",
-   "status": "Closing Soon",
-   "regLink": "https://www.ifinish.in/running/FTR2026",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/FTR2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -2520,7 +442,7 @@
    "organizer": null,
    "regOpens": null,
    "regCloses": null,
-   "status": "Check Organiser",
+   "status": "Concluded",
    "regLink": null,
    "entry": null,
    "sources": [
@@ -2531,132 +453,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-vedanta-pink-city-half-marathon-2026-11th-edition",
-   "name": "VEDANTA PINK CITY HALF MARATHON 2026 – 11TH EDITION",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Jaipur",
-   "venue": "Albert Hall Museum, Jaipur, Rajasthan",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21.1km Run",
-    "10km Run",
-    "5km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Anybody Can Run (ABCR)",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://registration.pinkcitymarathon.com/register",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/vedanta-pink-city-half-marathon-2026-11th-edition"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-winter-arc-edition-1-2026",
-   "name": "WINTER ARC – EDITION 1 – 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Bengaluru",
-   "venue": "Budigere Cross, East Bengaluru, Karnataka",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "3km Run",
-    "5km Run",
-    "10km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Blitz Club",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://blitzclub.in/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/winter-arc-edition-1-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "mm-winter-champ-run-2026",
-   "name": "WINTER CHAMP RUN 2026",
-   "date": "2026-11-29",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "New Delhi",
-   "venue": "New Delhi",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "21km Run",
-    "10km Run",
-    "5km Run",
-    "3km Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "Mojo Marathons",
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://registrations.indiarunning.com/winter_champ_run_delhi_2026_39816",
-   "entry": null,
-   "sources": [
-    {
-     "name": "MarathonMitra",
-     "url": "https://marathonmitra.com/events/winter-champ-run-2026"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -2694,7 +491,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -2732,62 +529,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-nextmile10kstepsaday7dayhabitchallenge-37625",
-   "name": "NextMile 10K Steps a Day 7 Day Habit Challenge",
-   "date": "2026-11-30",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Anywhere",
-   "venue": "",
-   "country": "India",
-   "region": "India - Other",
-   "discipline": "Virtual",
-   "distances": [
-    3.0,
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "10K Steps a Day – 7 Day Habit Challenge",
-    "10K Steps a Day – 7 Day Habit Challenge (Buddy 2 People)",
-    "Momentum Run 5K",
-    "Momentum Run 3K",
-    "Momentum Run 10K",
-    "NextMile STREAK 7 – 7 Day Challenge (solo 1 Person)",
-    "NextMile STREAK 7 – 7 Day Challenge (Buddy 2 People)",
-    "NextMile STREAK 7 – 7 Day Challenge (Trio 3 People)",
-    "NextMile STREAK 7 – 7 Day Challenge (Squad 4 People)"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/nextmile10kstepsaday7dayhabitchallenge-37625",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/nextmile10kstepsaday7dayhabitchallenge-37625"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/nextmile3k5k10kchallengerunanytimeearnyourmedal-42203"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/nextmile_streak_7_30_minutes_7_days_consistency_challenge_42856"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -2825,47 +567,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ifinish-stride_as_one",
-   "name": "Stride As One - Run the Festive Miles",
-   "date": "2026-11-30",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Hyderabad",
-   "venue": "Anywhere in India",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Virtual",
-   "distances": [
-    3.0,
-    5.0,
-    7.0,
-    10.0,
-    15.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "stepout2play",
-   "regOpens": "2026-11-03",
-   "regCloses": "2026-11-27",
-   "status": "Closing Soon",
-   "regLink": "https://www.ifinish.in/running/stride_as_one",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/stride_as_one"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -2900,7 +602,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -2936,42 +638,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-60_days_consistency_challenge_14th_edition_38245",
-   "name": "60 Days Consistency Challenge. 14th Edition",
-   "date": "2026-12-03",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Anywhere",
-   "venue": "",
-   "country": "India",
-   "region": "India - Other",
-   "discipline": "Virtual",
-   "distances": [],
-   "categories": [
-    "60 Days. 6L steps"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/60_days_consistency_challenge_14th_edition_38245",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/60_days_consistency_challenge_14th_edition_38245"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3008,7 +675,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3066,7 +733,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3110,7 +777,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3147,7 +814,42 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-seniorcitizenwellnessprogrammumbai5thdecember2026-43569",
+   "name": "Senior citizen wellness program - Mumbai- 5th December 2026",
+   "date": "2026-12-05",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Mount Mary",
+   "venue": "Byramji Jeejeebhoy Road, Bandstand Promenade, Mount Mary, Bandra West, Mumbai, Maharashtra 400050, India, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [],
+   "categories": [
+    "Yoga & Laughter Club"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/seniorcitizenwellnessprogrammumbai5thdecember2026-43569",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/seniorcitizenwellnessprogrammumbai5thdecember2026-43569"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3193,7 +895,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3214,10 +916,10 @@
     110.0
    ],
    "categories": [
-    "10 K - Vanajangi Challenge",
     "25 K - Debut Trail",
-    "50 K - Tame the Trail",
-    "110K - Conquer the Trail"
+    "10 K - Vanajangi Challenge",
+    "110K - Conquer the Trail",
+    "50 K - Tame the Trail"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -3236,7 +938,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3272,7 +974,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3313,7 +1015,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3352,7 +1054,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3391,7 +1093,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3417,9 +1119,9 @@
     "3km Run",
     "1.6km Run",
     "Run Only Pass",
+    "5k Run/Walk",
     "1.6K Walk/Run",
     "3k Walk/Run",
-    "5k Run/Walk",
     "10 Run/Walk"
    ],
    "priceFrom": null,
@@ -3428,7 +1130,7 @@
    "organizer": "Leanpitch Technologies Pvt Ltd",
    "regOpens": "2026-09-22",
    "regCloses": "2026-12-04",
-   "status": "Registrations Open",
+   "status": "Closing Soon",
    "regLink": "https://www.ifinish.in/running/December_2026",
    "entry": null,
    "sources": [
@@ -3447,7 +1149,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3484,7 +1186,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3525,17 +1227,17 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "ifinish-Dosti_2026",
-   "name": "Dosti Thane Half Marathon – Season 5",
+   "id": "mm-dosti-thane-half-marathon",
+   "name": "DOSTI THANE HALF MARATHON",
    "date": "2026-12-06",
    "dateTBC": false,
    "endDate": null,
-   "city": "Mumbai",
-   "venue": "Dosti Westcounty, Balkum, Thane",
+   "city": "Thane",
+   "venue": "Dosti West County, Balkum, Thane",
    "country": "India",
    "region": "India - West",
    "discipline": "Road",
@@ -3548,25 +1250,21 @@
     "5km Run",
     "10km Run",
     "21.1km Run",
-    "1 Mile Kids/Family Run - Untimed",
-    "5 Km Dream Run - Untimed",
     "10 Km Power Run - Timed",
-    "21 Km Half Marathon - Timed"
+    "Prudential Family Run - 1 Miler Untimed",
+    "21 Km Half Marathon - Timed",
+    "5 Km Dream Run - Untimed"
    ],
-   "priceFrom": 1000,
+   "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
    "organizer": "Playfree Sports India",
-   "regOpens": "2026-08-19",
-   "regCloses": "2026-12-01",
-   "status": "Closing Soon",
-   "regLink": "https://www.ifinish.in/running/Dosti_2026",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://playfreesportsindia.com/event/dosti-thane-half-marathon-season-5/",
    "entry": null,
    "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/Dosti_2026"
-    },
     {
      "name": "MarathonMitra",
      "url": "https://marathonmitra.com/events/dosti-thane-half-marathon"
@@ -3578,7 +1276,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3619,7 +1317,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3657,7 +1355,7 @@
    "organizer": "Grand Indian Trails",
    "regOpens": "2026-05-15",
    "regCloses": "2026-12-04",
-   "status": "Registrations Open",
+   "status": "Closing Soon",
    "regLink": "https://www.ifinish.in/running/DUT26",
    "entry": null,
    "sources": [
@@ -3676,7 +1374,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3697,10 +1395,10 @@
     21.1
    ],
    "categories": [
-    "3 KM Fun Run",
-    "5 KM Fun Run",
-    "5 KM Timed Run",
     "10 KM Timed Run",
+    "3 KM Fun Run",
+    "5 KM Timed Run",
+    "5 KM Fun Run",
     "21 KM Timed Run"
    ],
    "priceFrom": null,
@@ -3720,7 +1418,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3763,7 +1461,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3788,10 +1486,10 @@
     "10km Run",
     "5km Run",
     "2km Run",
-    "2KM RUN -- FUN RUN(Non-Timed Run)",
-    "5KM RUN – FITNESS RUN(Timed Run)",
     "10KM RUN – ULTRA RUN(Timed Run)",
-    "21.1KM RUN – LEGENDS RUN(Timed Run)"
+    "2KM RUN -- FUN RUN(Non-Timed Run)",
+    "21.1KM RUN – LEGENDS RUN(Timed Run)",
+    "5KM RUN – FITNESS RUN(Timed Run)"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -3799,7 +1497,7 @@
    "organizer": "Splash International Group",
    "regOpens": "2026-09-29",
    "regCloses": "2026-12-04",
-   "status": "Registrations Open",
+   "status": "Closing Soon",
    "regLink": "https://www.ifinish.in/running/GLHM26",
    "entry": null,
    "sources": [
@@ -3818,7 +1516,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3861,7 +1559,46 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-kleinetics_kommando_challenge_s6_40675",
+   "name": "KLEINETICS KOMMANDO CHALLENGE S6",
+   "date": "2026-12-06",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Matunga East",
+   "venue": "2VG4+6VM, Nathalal Parekh Marg, Matunga East, Mumbai, Maharashtra 400019, India, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [],
+   "categories": [
+    "6 - 7 YEARS OLD",
+    "8 - 9 YEARS OLD",
+    "10 - 11 YEARS OLD",
+    "12 - 15 YEARS OLD",
+    "4 -  5 YEARS OLD"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/kleinetics_kommando_challenge_s6_40675",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/kleinetics_kommando_challenge_s6_40675"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3904,7 +1641,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3926,11 +1663,7 @@
    "categories": [
     "10km Run",
     "5km Run",
-    "2km Run",
-    "2KM Fun Run - Minimum Age 6 Years",
-    "5KM Fun Run - Minimum Age 10 Years",
-    "5KM Timed Run - Minimum Age 10 Years",
-    "10KM Timed Run - Minimum Age 16 Years"
+    "2km Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -3945,15 +1678,11 @@
     {
      "name": "MarathonMitra",
      "url": "https://marathonmitra.com/events/news18-run-bangla-run-2026"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/news18_run_bangla_run_26113"
     }
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -3990,7 +1719,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4027,7 +1756,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4054,14 +1783,14 @@
     "3km Run",
     "5km Run",
     "10km Run",
+    "10K FUN RUN",
+    "5K FUN RUN",
+    "10K TIMED RUN",
     "1K KIDS RUN",
     "2K KIDS RUN",
-    "2K Freestyle Costume Run",
-    "10K FUN RUN",
     "3KM Walkathon",
-    "5K FUN RUN",
     "5K TIMED RUN",
-    "10K TIMED RUN"
+    "2K Freestyle Costume Run"
    ],
    "priceFrom": 1000,
    "currency": "INR",
@@ -4069,7 +1798,7 @@
    "organizer": "TE SPORTS FITNESS",
    "regOpens": "2026-06-26",
    "regCloses": "2026-12-04",
-   "status": "Registrations Open",
+   "status": "Closing Soon",
    "regLink": "https://www.ifinish.in/running/NRCT_2026",
    "entry": null,
    "sources": [
@@ -4092,7 +1821,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4136,7 +1865,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4173,7 +1902,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4222,7 +1951,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4263,7 +1992,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment"
    ]
@@ -4310,7 +2039,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4386,7 +2115,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4425,6 +2154,41 @@
    "causes": []
   },
   {
+   "id": "ir-wesnessrun2quizmumbai2026-41467",
+   "name": "Wesness Run2Quiz Mumbai 2026",
+   "date": "2026-12-06",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Caffè Nero, Trent House, Bandra Kurla Complex",
+   "venue": "Caffè Nero, Plot No:C60, Bandra Kurla Complex Rd, beside Citi Bank, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [],
+   "categories": [
+    "Wesness Run2Quiz"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/wesnessrun2quizmumbai2026-41467",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/wesnessrun2quizmumbai2026-41467"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
    "id": "fm-the-border-2026",
    "name": "The Border 2026",
    "date": "2026-12-07",
@@ -4458,7 +2222,50 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-athnavvirtualrun2026-32430",
+   "name": "ATHNAV VIRTUAL RUN - 2026, International Anti-Corruption Day",
+   "date": "2026-12-09",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Anywhere",
+   "venue": "",
+   "country": "India",
+   "region": "India - Other",
+   "discipline": "Virtual",
+   "distances": [
+    3.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "5K Run",
+    "10K Run",
+    "3K Run",
+    "21K Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/athnavvirtualrun2026-32430",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/athnavvirtualrun2026-32430"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4493,7 +2300,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4534,7 +2341,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4569,7 +2376,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Armed forces welfare"
    ]
@@ -4607,7 +2414,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4658,7 +2465,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4695,7 +2502,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4732,7 +2539,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4775,7 +2582,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4818,7 +2625,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4844,10 +2651,10 @@
     "5km Run",
     "3km Run",
     "3KM NATURE WALK",
-    "3KM",
-    "5KM",
     "10KM",
-    "21KM"
+    "21KM",
+    "3KM",
+    "5KM"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -4870,7 +2677,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4911,7 +2718,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4949,7 +2756,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -4988,7 +2795,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5014,9 +2821,9 @@
     "5km Run",
     "2km Run",
     "2KM RUN – FUN RUN(Non-Timed Run)",
+    "21.1KM RUN – LEGENDS RUN(Timed Run)",
     "5KM RUN – FITNESS RUN(Timed Run)",
-    "10KM RUN – EMPOWER RUN(Timed Run)",
-    "21.1KM RUN – LEGENDS RUN(Timed Run)"
+    "10KM RUN – EMPOWER RUN(Timed Run)"
    ],
    "priceFrom": 699,
    "currency": "INR",
@@ -5024,7 +2831,7 @@
    "organizer": "Splash International Group",
    "regOpens": "2026-11-19",
    "regCloses": "2026-12-10",
-   "status": "Registrations Open",
+   "status": "Closing Soon",
    "regLink": "https://www.ifinish.in/running/DwarkaLegendsHM",
    "entry": null,
    "sources": [
@@ -5043,7 +2850,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5084,7 +2891,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5127,7 +2934,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5151,13 +2958,13 @@
     "21km Run",
     "10km Run",
     "5km Run",
-    "3 KM Fun Run",
-    "5KM Run (Open)",
-    "5KM Run - Veterans",
     "10KM Run - Veterans",
+    "21 KM Half Marathon (Open)",
     "10KM Run (Open)",
+    "5KM Run (Open)",
     "21 KM Half Marathon - Veterans",
-    "21 KM Half Marathon (Open)"
+    "5KM Run - Veterans",
+    "3 KM Fun Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -5180,7 +2987,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Armed forces welfare"
    ]
@@ -5243,10 +3050,10 @@
     "5km Run",
     "10km Run",
     "21km Run",
-    "KAMOTHE HALF MARATHON - RUN FOR ORPHANS' EDUCATION 3KM",
     "KAMOTHE HALF MARATHON - RUN FOR ORPHANS' EDUCATION 5KM",
-    "KAMOTHE HALF MARATHON - RUN FOR ORPHANS' EDUCATION 10KM",
-    "KAMOTHE HALF MARATHON - RUN FOR ORPHANS' EDUCATION 21KM"
+    "KAMOTHE HALF MARATHON - RUN FOR ORPHANS' EDUCATION 21KM",
+    "KAMOTHE HALF MARATHON - RUN FOR ORPHANS' EDUCATION 3KM",
+    "KAMOTHE HALF MARATHON - RUN FOR ORPHANS' EDUCATION 10KM"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -5269,7 +3076,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5310,7 +3117,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5353,7 +3160,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5379,7 +3186,7 @@
    "organizer": "Mandamarri Runners",
    "regOpens": "2026-11-13",
    "regCloses": "2026-12-06",
-   "status": "Registrations Open",
+   "status": "Closing Soon",
    "regLink": "https://www.ifinish.in/running/MR-26",
    "entry": null,
    "sources": [
@@ -5390,7 +3197,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5435,7 +3242,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment"
    ]
@@ -5474,7 +3281,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5497,10 +3304,10 @@
     "10km Run",
     "5km Run",
     "2km Run",
+    "10KM Run",
     "2KM Run",
     "5KM Fun Run",
-    "5K Timed Run",
-    "10KM Run"
+    "5K Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -5527,17 +3334,17 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "ir-one_earth_one_heart_5k_bengaluru_8890",
-   "name": "One Earth One Heart 5K Bengaluru",
+   "id": "mm-one-earth-one-heart-5k-bengaluru-2026",
+   "name": "ONE EARTH ONE HEART 5K BENGALURU 2026",
    "date": "2026-12-13",
    "dateTBC": false,
    "endDate": null,
-   "city": "BEML Layout",
-   "venue": "6th Main Road, Gokhale Rd, BEML Layout, BEML Layout 3rd Stage, Rajarajeshwari Nagar, Bengaluru, Karnataka 560098, India, Karnataka",
+   "city": "Bengaluru",
+   "venue": "Kempegowda Playground, RR Nagar, BEML Layout, Rajarajeshwari Nagar, Bengaluru",
    "country": "India",
    "region": "India - South",
    "discipline": "Road",
@@ -5545,19 +3352,23 @@
     5.0
    ],
    "categories": [
-    "Student Offer",
-    "5k run"
+    "5k run",
+    "Student Offer"
    ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": null,
+   "organizer": "RGB NET PRODUCTIONS",
    "regOpens": null,
    "regCloses": null,
    "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/one_earth_one_heart_5k_bengaluru_8890",
+   "regLink": "https://registrations.indiarunning.com/one_earth_one_heart_5k_bengaluru_8890",
    "entry": null,
    "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/one-earth-one-heart-5k-bengaluru-2026"
+    },
     {
      "name": "IndiaRunning",
      "url": "https://indiarunning.com/events/one_earth_one_heart_5k_bengaluru_8890"
@@ -5565,7 +3376,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5606,7 +3417,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5644,7 +3455,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5691,7 +3502,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5716,13 +3527,13 @@
     "5km Run",
     "10km Run",
     "16km Run",
-    "3K FUN RUN",
     "5K RUN ( 50 + AGE CATEGORY ) TIMING CHIP",
-    "5K RUN ( 17 TO 49 YEARS BELOW ) TIMING CHIP",
     "10K RUN ( 17 TO 49 YEARS BELOW ) TIMING CHIP",
     "10K RUN ( 50+ AGE CATEGORY ) TIMING CHIP",
+    "5K RUN ( 17 TO 49 YEARS BELOW ) TIMING CHIP",
     "16K RUN ( 50 + AGE CATEGORY ) TIMING CHIP",
-    "16K RUN ( 17 TO 49 YEARS BELOW ) TIMING CHIP"
+    "16K RUN ( 17 TO 49 YEARS BELOW ) TIMING CHIP",
+    "3K FUN RUN"
    ],
    "priceFrom": 649,
    "currency": "INR",
@@ -5749,7 +3560,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Armed forces welfare"
    ]
@@ -5792,19 +3603,19 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "mm-sbi-green-marathon-guwahati-2026-season-7",
-   "name": "SBI GREEN MARATHON GUWAHATI 2026 – SEASON 7",
+   "id": "mm-sbi-green-marathon-bhopal-2026-season-7",
+   "name": "SBI GREEN MARATHON BHOPAL 2026 – SEASON 7",
    "date": "2026-12-13",
    "dateTBC": false,
    "endDate": null,
-   "city": "Guwahati",
-   "venue": "Sarusajai Sports Complex, Guwahati",
+   "city": "Bhopal",
+   "venue": "Tatya Tope Stadium, Bhopal, Madhya Pradesh",
    "country": "India",
-   "region": "India - East & North-East",
+   "region": "India - West",
    "discipline": "Road",
    "distances": [
     5.0,
@@ -5823,9 +3634,13 @@
    "regOpens": null,
    "regCloses": null,
    "status": "Check Organiser",
-   "regLink": "https://www.citywoofer.com/e/sbi-green-marathon-s7-guwahati",
+   "regLink": "https://www.citywoofer.com/e/sbi-green-marathon-s7-bhopal",
    "entry": null,
    "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/sbi-green-marathon-bhopal-2026-season-7"
+    },
     {
      "name": "MarathonMitra",
      "url": "https://marathonmitra.com/events/sbi-green-marathon-guwahati-2026-season-7"
@@ -5833,7 +3648,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment"
    ]
@@ -5876,7 +3691,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5932,7 +3747,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -5970,7 +3785,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6013,7 +3828,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Armed forces welfare"
    ]
@@ -6037,10 +3852,7 @@
    "categories": [
     "5km Run",
     "10km Run",
-    "21km Run",
-    "5 KM Inspiration Run - Timed",
-    "10 KM Challenge Run - Timed",
-    "(21 KM) HALF MARATHON - Timed Run"
+    "21km Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -6055,15 +3867,52 @@
     {
      "name": "MarathonMitra",
      "url": "https://marathonmitra.com/events/sikar-marathon-2026"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/sikar_marathon__2026_3rd_edition_81043"
     }
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-the-sarjapura-run-2026-bengaluru-1st-edition",
+   "name": "THE SARJAPURA RUN 2026 – BENGALURU (1ST EDITION)",
+   "date": "2026-12-13",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Bengaluru",
+   "venue": "Sarjapura, Bengaluru, Karnataka – 562125",
+   "country": "India",
+   "region": "India - South",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Sarjapura Runners and Gadinadu Sports Club",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://www.novarace.in/events/the-sarjapura-run-2026/",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/the-sarjapura-run-2026-bengaluru-1st-edition"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6104,7 +3953,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6142,7 +3991,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6183,7 +4032,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6193,7 +4042,7 @@
    "dateTBC": false,
    "endDate": null,
    "city": "Vasai-Virar",
-   "venue": "",
+   "venue": "India",
    "country": "India",
    "region": "India - West",
    "discipline": "Road",
@@ -6204,11 +4053,17 @@
     21.1,
     42.2
    ],
-   "categories": [],
+   "categories": [
+    "42.2km Run",
+    "21.1km Run",
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": null,
+   "organizer": "Vasai-Virar City Municipal Corporation (VVMC) and Vasai Taluka Kala-Krida Vikas Mandal",
    "regOpens": "2026-10-15",
    "regCloses": null,
    "status": "Registrations Open",
@@ -6218,6 +4073,10 @@
     {
      "name": "Free Press Journal",
      "url": "https://www.freepressjournal.in/sports/13th-vasai-virar-mayors-marathon-scheduled-for-december-13-registrations-open-october-15"
+    },
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/13th-national-vasai-virar-mayors-marathon-2026"
     }
    ],
    "tier": "Marquee India",
@@ -6275,6 +4134,53 @@
    ]
   },
   {
+   "id": "ir-worldaidsdayrun2026togetherwerunforawareness-54799",
+   "name": "World Aids Day Run 2026 - Together, We Run for Awareness",
+   "date": "2026-12-13",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Anywhere",
+   "venue": "",
+   "country": "India",
+   "region": "India - Other",
+   "discipline": "Virtual",
+   "distances": [
+    3.0,
+    5.0,
+    7.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "3Km Run",
+    "7 Km Run",
+    "10Km Run",
+    "21 KM HALF MARATHON RUN",
+    "5Km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/worldaidsdayrun2026togetherwerunforawareness-54799",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/worldaidsdayrun2026togetherwerunforawareness-54799"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": [
+    "Awareness"
+   ]
+  },
+  {
    "id": "fm-lokmat-mahamarathon-chhatrapati-sambhajinagar-2026-2026",
    "name": "Lokmat MahaMarathon Chhatrapati Sambhajinagar 2026",
    "date": "2026-12-14",
@@ -6309,7 +4215,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6345,7 +4251,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6380,7 +4286,52 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-sundown-run-6th-edition-2026-gurugram",
+   "name": "SUNDOWN RUN – 6TH EDITION 2026 (GURUGRAM)",
+   "date": "2026-12-19",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "gurgaon",
+   "venue": "Karma Lakelands, NH-8, Sector 80, Gurugram, Haryana",
+   "country": "India",
+   "region": "India - North",
+   "discipline": "Ultra (Road)",
+   "distances": [
+    5.0,
+    10.0,
+    21.1,
+    30.0,
+    50.0
+   ],
+   "categories": [
+    "50km Run",
+    "30km Run",
+    "21.1km Run",
+    "10km Run",
+    "5km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Perfect Fitness Solutions Pvt. Ltd. (PFS India)",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://sundownrun.pfsindia.in/register",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/sundown-run-6th-edition-2026-gurugram"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6405,10 +4356,10 @@
     "10km Run",
     "5km Run",
     "3km Run",
-    "3 KM Green Fun Run",
-    "5 KM Green Sprint",
+    "21.1 KM – Half Marathon Green Challenge",
     "10 KM Green Stride",
-    "21.1 KM – Half Marathon Green Challenge"
+    "3 KM Green Fun Run",
+    "5 KM Green Sprint"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -6431,7 +4382,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment"
    ]
@@ -6472,7 +4423,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6509,7 +4460,44 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ifinish-ERun26",
+   "name": "Ethnic Run 2026",
+   "date": "2026-12-20",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Hyderabad",
+   "venue": "Rajeev Nagar",
+   "country": "India",
+   "region": "India - South",
+   "discipline": "Road",
+   "distances": [
+    2.0,
+    3.0,
+    5.0
+   ],
+   "categories": [],
+   "priceFrom": 299,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "sujatha suravae",
+   "regOpens": "2026-10-09",
+   "regCloses": "2026-12-18",
+   "status": "Registrations Open",
+   "regLink": "https://www.ifinish.in/running/ERun26",
+   "entry": null,
+   "sources": [
+    {
+     "name": "iFinish",
+     "url": "https://www.ifinish.in/running/ERun26"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6532,9 +4520,9 @@
     "21km Run",
     "10km Run",
     "3km Run",
-    "3KM",
+    "21KM",
     "10KM",
-    "21KM"
+    "3KM"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -6557,7 +4545,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6594,7 +4582,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6632,7 +4620,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6675,7 +4663,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6718,7 +4706,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6755,7 +4743,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6782,14 +4770,14 @@
     "3km Run",
     "5km Run",
     "10km Run",
-    "1K Kids Run",
-    "2K Kids Run",
-    "2K Freestyle Costume Run",
     "5K Fun Run",
+    "1K Kids Run",
     "3KM Walkathon",
-    "10K Fun Run",
     "5K Timed Run",
-    "10K Timed Run"
+    "10K Fun Run",
+    "2K Kids Run",
+    "10K Timed Run",
+    "2K Freestyle Costume Run"
    ],
    "priceFrom": 1000,
    "currency": "INR",
@@ -6820,7 +4808,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6845,8 +4833,8 @@
     "2km Run",
     "2KM Run",
     "5KM Fun Run",
-    "5K Timed Run",
-    "10KM Run"
+    "10KM Run",
+    "5K Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -6873,8 +4861,51 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
+  },
+  {
+   "id": "mm-pinkathon-mumbai-2026-11th-edition",
+   "name": "PINKATHON MUMBAI 2026 – 11TH EDITION",
+   "date": "2026-12-20",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Mumbai",
+   "venue": "Inorbit Mall, Malad, Mumbai, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Pinkathon",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://pinkathon.eventsignuphub.com/mumbai-2026",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/pinkathon-mumbai-2026-11th-edition"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": [
+    "Health"
+   ]
   },
   {
    "id": "mm-pune-junior-marathon-2026",
@@ -6924,7 +4955,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -6964,7 +4995,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7001,7 +5032,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7038,7 +5069,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7077,7 +5108,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Charity & fundraising"
    ]
@@ -7104,17 +5135,17 @@
     "5km Run",
     "10km Run",
     "21.1km Run",
-    "2 and Half KM x Untimed",
-    "5 KM x Timed",
     "10 KM x Timed",
-    "21 KM x Timed"
+    "2 and Half KM x Untimed",
+    "21 KM x Timed",
+    "5 KM x Timed"
    ],
    "priceFrom": 700,
    "currency": "INR",
    "priceNote": null,
    "organizer": "Vision Sports Reconnect Pvt Ltd",
    "regOpens": "2026-09-08",
-   "regCloses": "2026-12-18",
+   "regCloses": "2026-12-17",
    "status": "Registrations Open",
    "regLink": "https://www.ifinish.in/running/Queen_2026",
    "entry": null,
@@ -7134,7 +5165,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Charity & fundraising"
    ]
@@ -7177,7 +5208,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment"
    ]
@@ -7216,7 +5247,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7240,11 +5271,7 @@
     "32km Run",
     "21.1km Run",
     "10km Run",
-    "5km Run",
-    "Thump! 5K RUN",
-    "Thump! 10K RUN",
-    "Thump! Half Marathon",
-    "20 Miler (32 KMs) RUN"
+    "5km Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -7261,17 +5288,13 @@
      "url": "https://marathonmitra.com/events/thump-celebration-bengaluru-2026-1"
     },
     {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/thump_celebration_bengaluru_12_marathon_and_10k_run_2026_38459"
-    },
-    {
      "name": "FatMarathoner calendar",
      "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
     }
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7355,18 +5378,18 @@
     "21.1km Run",
     "10km Run",
     "5km Run",
-    "5K RUN",
-    "10K RUN",
-    "HALF MARATHON",
     "ULTRA 50 KM",
-    "MARATHON"
+    "MARATHON",
+    "HALF MARATHON",
+    "10K RUN",
+    "5K RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
    "organizer": "GiggleMug Events",
    "regOpens": "2026-09-25",
-   "regCloses": "2026-11-30",
+   "regCloses": "2026-12-09",
    "status": "Closing Soon",
    "regLink": "https://www.ifinish.in/running/TUM26",
    "entry": null,
@@ -7386,7 +5409,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7411,10 +5434,10 @@
     "5km Run",
     "10km Run",
     "21km Run",
-    "3Km Fun Run",
     "5Km Timed Event",
-    "10Km Timed Event",
-    "21Km Timed Event"
+    "21Km Timed Event",
+    "3Km Fun Run",
+    "10Km Timed Event"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -7441,7 +5464,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7484,7 +5507,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7527,7 +5550,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7564,7 +5587,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7601,7 +5624,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7626,9 +5649,9 @@
     "5km Run",
     "10km Run",
     "21km Run",
-    "5KM",
+    "Half Marathon",
     "10KM",
-    "Half Marathon"
+    "5KM"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -7651,7 +5674,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7690,7 +5713,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7727,7 +5750,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7764,7 +5787,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7792,7 +5815,7 @@
    "organizer": "Peravoor Sports Foundation",
    "regOpens": "2026-09-07",
    "regCloses": "2026-12-07",
-   "status": "Registrations Open",
+   "status": "Closing Soon",
    "regLink": "https://www.ifinish.in/running/peravoor_26",
    "entry": null,
    "sources": [
@@ -7807,7 +5830,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7852,7 +5875,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7895,7 +5918,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7935,7 +5958,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7970,7 +5993,50 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-bengal-runner-of-the-year-awards-2025-26",
+   "name": "Bengal Runner of the Year Awards 2025-26",
+   "date": "2026-12-27",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Kolkata",
+   "venue": "Kolkata, West Bengal (To be Announced shortly)",
+   "country": "India",
+   "region": "India - East & North-East",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "categories": [
+    "5km Run",
+    "10km Run",
+    "21.1km Run",
+    "42.2km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Weplay",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://marathonmitra.com/events/bengal-runner-of-the-year-awards-2025-26",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/bengal-runner-of-the-year-awards-2025-26"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -7993,12 +6059,12 @@
     "21.1km Run",
     "10km Run",
     "5km Run",
+    "Half Marathon (21.097 km)",
+    "10 K Run",
+    "5 K Run",
     "Virtual Half Marathon (21.097 km)",
     "Virtual 10 K Run",
-    "Virtual 5 K Run",
-    "5 K Run",
-    "10 K Run",
-    "Half Marathon (21.097 km)"
+    "Virtual 5 K Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -8021,7 +6087,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8063,7 +6129,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8084,7 +6150,13 @@
     21.1,
     42.2
    ],
-   "categories": [],
+   "categories": [
+    "42.2km Run",
+    "21.1km Run",
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
    "priceFrom": 560,
    "currency": "INR",
    "priceNote": null,
@@ -8098,11 +6170,52 @@
     {
      "name": "iFinish",
      "url": "https://www.ifinish.in/running/Dharamshala2"
+    },
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/dharamshala-marathon-20-himachal-pradesh"
     }
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ifinish-GR-26",
+   "name": "Gandikota Run 2026",
+   "date": "2026-12-27",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Jammalamadugu",
+   "venue": "Gandikota",
+   "country": "India",
+   "region": "India - Other",
+   "discipline": "Trail",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "SSEVENTS",
+   "regOpens": "2026-11-17",
+   "regCloses": "2026-12-24",
+   "status": "Registrations Open",
+   "regLink": "https://www.ifinish.in/running/GR-26",
+   "entry": null,
+   "sources": [
+    {
+     "name": "iFinish",
+     "url": "https://www.ifinish.in/running/GR-26"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8138,7 +6251,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8181,7 +6294,89 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-hindusthan-club-mini-marathon",
+   "name": "HINDUSTHAN CLUB MINI MARATHON",
+   "date": "2026-12-27",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Kolkata",
+   "venue": "Hindusthan Club, Kolkata, West Bengal, India",
+   "country": "India",
+   "region": "India - East & North-East",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Hindusthan Club",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://athlenic.com/raisingthedust26",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/hindusthan-club-mini-marathon"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-kaziranga-ultra-trails-2026-assam",
+   "name": "KAZIRANGA ULTRA TRAILS 2026 – ASSAM",
+   "date": "2026-12-27",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "",
+   "venue": "Gateway Agoratoli Resort, Opposite Agoratoli Range Office, Kaziranga National Park, Assam",
+   "country": "India",
+   "region": "India - East & North-East",
+   "discipline": "Ultra (Road)",
+   "distances": [
+    10.0,
+    25.0,
+    50.0
+   ],
+   "categories": [
+    "50km Run",
+    "25km Run",
+    "10km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Kaziranga Endurance Foundation",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://konfhub.com/kaziranga-ultra-trails",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/kaziranga-ultra-trails-2026-assam"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8205,11 +6400,7 @@
     "2km Run",
     "5km Run",
     "10km Run",
-    "21km Run",
-    "KHM2K",
-    "KHM5K",
-    "KHM10K",
-    "KHM 21K"
+    "21km Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -8224,15 +6415,59 @@
     {
      "name": "MarathonMitra",
      "url": "https://marathonmitra.com/events/kolkata-half-marathon-2026"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/kolkata_half_marathon_66641"
     }
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-mahabaleshwar-eco-trail-2026",
+   "name": "MAHABALESHWAR ECO TRAIL 2026",
+   "date": "2026-12-27",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Mahabaleshwar",
+   "venue": "Biodiversity Park, near Mapro Garden, Ganeshpeth, Panchgani–Mahabaleshwar Road, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Trail",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "3km Run",
+    "5km Run",
+    "10km Run",
+    "3 KM- Fun Run",
+    "5 KM",
+    "10 KM"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Pinkholic India Foundation",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://registrations.indiarunning.com/mahabaleshwarecotrail2026-42280",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/mahabaleshwar-eco-trail-2026"
+    },
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/mahabaleshwarecotrail2026-42280"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8270,7 +6505,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8287,13 +6522,21 @@
    "distances": [
     1.0,
     2.0,
-    3.0
+    3.0,
+    5.0,
+    10.0,
+    21.1
    ],
    "categories": [
     "1 KM Run",
     "3 KM Run",
     "500 Meter Run",
-    "2 KM Run"
+    "2 KM Run",
+    "3 KM Fun Run",
+    "5 KM Fun Run",
+    "5 KM Timed Run",
+    "10 KM Timed Run",
+    "21.1 KM Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -8308,11 +6551,15 @@
     {
      "name": "IndiaRunning",
      "url": "https://indiarunning.com/events/mumbai_kids_marathon__childrens_day_edition_83387"
+    },
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/mumbai_unity_marathon__last_marathon_of_2026_73262"
     }
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8354,7 +6601,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8380,12 +6627,12 @@
     "5km Run",
     "3km Run",
     "Junior fun run",
-    "3K FUN RUN",
-    "5K Non-Timed Run",
     "10K NON TIMED RUN",
-    "5K TIMED RUN",
+    "21 KM HALF MARATHON",
     "10K TIMED RUN",
-    "21 KM HALF MARATHON"
+    "5K Non-Timed Run",
+    "3K FUN RUN",
+    "5K TIMED RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -8408,7 +6655,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8449,7 +6696,52 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-sangli-marathon-2026-5th-edition",
+   "name": "SANGLI MARATHON 2026 – 5TH EDITION",
+   "date": "2026-12-27",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Sangli",
+   "venue": "Neminath Nagar Ground / Rajmati Ground, Vishrambag, Sangli, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0,
+    21.1,
+    35.0
+   ],
+   "categories": [
+    "35km Run",
+    "21.1km Run",
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Radhey Seva Foundation",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://konfhub.com/sm26",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/sangli-marathon-2026-5th-edition"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8486,7 +6778,87 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-ayodhya-test-marathon-2026",
+   "name": "Ayodhya Test Marathon 2026",
+   "date": "2026-12-31",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Ayodhya",
+   "venue": "Ram Katha Park, Ayodhya",
+   "country": "India",
+   "region": "India - Other",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "5km Run",
+    "10km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "MarathonMitra Test Events",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://marathonmitra.com/events/ayodhya-test-marathon-2026",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/ayodhya-test-marathon-2026"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-zero-hour-run-into-the-new-year-fitness-carnival-hyderabad-2026",
+   "name": "ZERO HOUR RUN INTO THE NEW YEAR & FITNESS CARNIVAL – HYDERABAD 2026",
+   "date": "2026-12-31",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Hyderabad",
+   "venue": "Gachibowli Stadium, Hyderabad, Telangana",
+   "country": "India",
+   "region": "India - South",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "3km Run",
+    "5km Run",
+    "10km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Adlife Trust (NGO)",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://ifinish.in/running/ZHRNY",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/zero-hour-run-into-the-new-year-fitness-carnival-hyderabad-2026"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8523,17 +6895,17 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "ir-aamchimumbaimarathon03012027-28729",
-   "name": "Aamchi Mumbai Marathon - 03-01-2027",
+   "id": "mm-aamchi-mumbai-marathon-2027",
+   "name": "Aamchi Mumbai Marathon 2027",
    "date": "2027-01-03",
    "dateTBC": false,
    "endDate": null,
-   "city": "Godrej Mangroves Area",
-   "venue": "Godrej Mangroves Area, Mankur, Mumbai, Maharashtra, India, Maharashtra",
+   "city": "Mumbai",
+   "venue": "Ghatkopar Eastern Express Highway Service Road, Mumbai",
    "country": "India",
    "region": "India - West",
    "discipline": "Road",
@@ -8544,22 +6916,30 @@
     21.1
    ],
    "categories": [
-    "3 KM Fun Run",
+    "21.1km Run",
+    "10km Run",
+    "5km Run",
+    "3km Run",
     "5 KM Fun Run",
     "Mumbai 21.1 KM Half Marathon",
+    "3 KM Fun Run",
     "Mumbai 10 KM Timed Run",
     "Mumbai 5 KM Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": null,
+   "organizer": "Omega Events",
    "regOpens": null,
    "regCloses": null,
    "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/aamchimumbaimarathon03012027-28729",
+   "regLink": "https://registrations.indiarunning.com/aamchimumbaimarathon03012027-28729",
    "entry": null,
    "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/aamchi-mumbai-marathon-2027"
+    },
     {
      "name": "IndiaRunning",
      "url": "https://indiarunning.com/events/aamchimumbaimarathon03012027-28729"
@@ -8567,7 +6947,52 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-ekal-run-pune-marathon-edition-4-2027",
+   "name": "EKAL RUN PUNE MARATHON – EDITION 4 | 2027",
+   "date": "2027-01-03",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Pune",
+   "venue": "Shree Shiv Chhatrapati Sports Complex, National Games Park, Mahalunge, Pune, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "categories": [
+    "42.2km Run",
+    "21.1km Run",
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Friends of Tribals Society",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://alpharacingsolution.com/e/Ekal-Run-Pune-Marathon-Edition4",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/ekal-run-pune-marathon-edition-4-2027"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8577,7 +7002,7 @@
    "dateTBC": false,
    "endDate": null,
    "city": "Chennai",
-   "venue": "Chennai, Tamil Nadu",
+   "venue": "Chennai, Tamil Nadu, India",
    "country": "India",
    "region": "India - South",
    "discipline": "Road",
@@ -8588,7 +7013,12 @@
     32,
     42.2
    ],
-   "categories": [],
+   "categories": [
+    "10km Run",
+    "21.1km Run",
+    "32km Run",
+    "42.195km Run"
+   ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
@@ -8602,6 +7032,10 @@
     {
      "name": "WebIndia press release",
      "url": "https://news.webindia123.com/news/articles/Business/20261013/4510515.html"
+    },
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/freshworks-chennai-marathon-2027"
     },
     {
      "name": "FatMarathoner calendar",
@@ -8633,7 +7067,11 @@
     16.1,
     21.1
    ],
-   "categories": [],
+   "categories": [
+    "21.1km Run",
+    "10km Run",
+    "5km Run"
+   ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
@@ -8647,64 +7085,25 @@
     {
      "name": "iFinish",
      "url": "https://www.ifinish.in/running/HCSWR_27_01"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-kota_half_marathon_34245",
-   "name": "Kota Half Marathon",
-   "date": "2027-01-03",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Kota",
-   "venue": "Kota, Rajasthan, India, Rajasthan",
-   "country": "India",
-   "region": "India - North",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "3K Fun Run",
-    "5K Timed",
-    "10K Classic",
-    "Half Marathon"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/kota_half_marathon_34245",
-   "entry": null,
-   "sources": [
+    },
     {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/kota_half_marathon_34245"
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/hyderabad-city-slam-211k-winter-run-2027"
     }
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "ir-kranti_jyoti_womens_run_2027_59904",
-   "name": "Kranti Jyoti Women's Run 2027",
+   "id": "mm-kranti-jyoti-womens-run-2027-pune",
+   "name": "KRANTI JYOTI WOMEN'S RUN 2027 – PUNE",
    "date": "2027-01-03",
    "dateTBC": false,
    "endDate": null,
-   "city": "Sadhu Vasvani Nagar",
-   "venue": "83, Pune University Rd, Sadhu Vasvani Nagar, Aundh, Pune, Maharashtra 411007, India, Maharashtra",
+   "city": "Pune",
+   "venue": "Sadhu Vasvani Nagar, Aundh, Pune, Maharashtra",
    "country": "India",
    "region": "India - West",
    "discipline": "Road",
@@ -8715,19 +7114,23 @@
    ],
    "categories": [
     "3KM RUN",
-    "5KM RUN",
-    "10Km"
+    "10Km",
+    "5KM RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": null,
+   "organizer": "SS Multi Sports & Events",
    "regOpens": null,
    "regCloses": null,
    "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/kranti_jyoti_womens_run_2027_59904",
+   "regLink": "https://registrations.indiarunning.com/kranti_jyoti_womens_run_2027_59904",
    "entry": null,
    "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/kranti-jyoti-womens-run-2027-pune"
+    },
     {
      "name": "IndiaRunning",
      "url": "https://indiarunning.com/events/kranti_jyoti_womens_run_2027_59904"
@@ -8735,7 +7138,185 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-kota-half-marathon-2027",
+   "name": "Kota Half Marathon 2027",
+   "date": "2027-01-03",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Kota",
+   "venue": "Kota",
+   "country": "India",
+   "region": "India - North",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "3km Run",
+    "5km Run",
+    "10km Run",
+    "21km Run",
+    "5K Timed",
+    "3K Fun Run",
+    "Half Marathon",
+    "10K Classic"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "RunnerX LLP",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://www.runnerx.in/login?origin=KTA",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/kota-half-marathon-2027"
+    },
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/kota_half_marathon_34245"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-lloyds-tadoba-jungle-marathon-2027-chandrapur",
+   "name": "LLOYDS TADOBA JUNGLE MARATHON 2027 – CHANDRAPUR",
+   "date": "2027-01-03",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Chandrapur",
+   "venue": "Shree Atal Bihari Vajpayee Sports Complex, Babupeth,Chandrapur,",
+   "country": "India",
+   "region": "India - Other",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "21km Run",
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Lloyds Metals and Energy Ltd.",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://konfhub.com/llyods-tadoba-jungle-marathon-2027",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/lloyds-tadoba-jungle-marathon-2027-chandrapur"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-lokmat-mahamarathon-season-10-nashik",
+   "name": "LOKMAT MAHAMARATHON SEASON 10 – NASHIK",
+   "date": "2027-01-03",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Nashik",
+   "venue": "Hutatma Anant Kanhere Maidan, Golf Club, Trimbak Road, Nashik, Maharashtra – 422002",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "21km Run",
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Lokmat Media Pvt. Ltd.",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://registration.eventforce.ai/event/47/lokmat-mahamarathon-season-10-nashik",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/lokmat-mahamarathon-season-10-nashik"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-namma-sankey-ota-2027-bengaluru",
+   "name": "NAMMA SANKEY OTA 2027 – BENGALURU",
+   "date": "2027-01-03",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Bengaluru",
+   "venue": "Sankey Tank, Sadashivanagar Gate, Bengaluru",
+   "country": "India",
+   "region": "India - South",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Free Runners",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://events.racetime.in/event_details/2026NSO?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacZOsKg7_oQlMpBwrxob2DdmbQrejV13DkFAbAHV1eB_20ej7XpxOXRKePJ3g_aem_Z-6pWplnM2UyeFITP7BRLg",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/namma-sankey-ota-2027-bengaluru"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8756,11 +7337,11 @@
     21.1
    ],
    "categories": [
-    "3KM Fun Run",
-    "5 KM Fun Run",
-    "5 KM Timed Run",
     "10 KM Timed Run",
-    "21.1 KM Half Marathon Timed Run"
+    "5 KM Timed Run",
+    "5 KM Fun Run",
+    "21.1 KM Half Marathon Timed Run",
+    "3KM Fun Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -8779,7 +7360,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Education"
    ]
@@ -8818,19 +7399,103 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Charity & fundraising"
    ]
   },
   {
-   "id": "fm-vrukshathon-10k-run-2027-2027",
+   "id": "mm-sambalpur-half-marathon-season-4-2027",
+   "name": "SAMBALPUR HALF MARATHON SEASON 4 – 2027",
+   "date": "2027-01-03",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Sambalpur",
+   "venue": "Nelson Mandela Chowk, Sambalpur",
+   "country": "India",
+   "region": "India - Other",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "21.1km Run",
+    "10km Run",
+    "5km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Happy Feet Sports Foundation",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://ironmonk.fit/reg3117.php",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/sambalpur-half-marathon-season-4-2027"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-tridhara-21k-marathon-2027-kolkata",
+   "name": "TRIDHARA 21K MARATHON 2027 – KOLKATA",
+   "date": "2027-01-03",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Kolkata",
+   "venue": "Deshapriya Park, Kolkata, West Bengal",
+   "country": "India",
+   "region": "India - East & North-East",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "21km Run",
+    "10km Run",
+    "5km Run",
+    "3km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Tridhara Sammilani",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://athlenic.com/tridhara27",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/tridhara-21k-marathon-2027-kolkata"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-vrukshathon-10k-run-2027",
    "name": "Vrukshathon 10K Run 2027",
    "date": "2027-01-03",
    "dateTBC": false,
    "endDate": null,
    "city": "Pune",
-   "venue": "Pune, Maharashtra",
+   "venue": "Savitribai Phule Pune University, Pune",
    "country": "India",
    "region": "India - West",
    "discipline": "Road",
@@ -8841,13 +7506,17 @@
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": null,
+   "organizer": "Vrukshathon Foundation & Fitness First India",
    "regOpens": null,
    "regCloses": null,
    "status": "Check Organiser",
-   "regLink": null,
+   "regLink": "https://alpharacingsolution.com/buy/vrukshathon-10k-2027",
    "entry": null,
    "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/vrukshathon-10k-run-2027"
+    },
     {
      "name": "FatMarathoner calendar",
      "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
@@ -8855,7 +7524,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8891,7 +7560,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8910,8 +7579,8 @@
     10.0
    ],
    "categories": [
-    "5K Run for Beginners",
-    "10K RUN"
+    "10K RUN",
+    "5K Run for Beginners"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -8930,7 +7599,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Empowerment"
    ]
@@ -8952,11 +7621,11 @@
     5.0
    ],
    "categories": [
-    "Run Only Pass",
     "3k Walk/Run",
-    "1.6K Walk/Run",
+    "10 Run/Walk",
+    "Run Only Pass",
     "5k Run/Walk",
-    "10 Run/Walk"
+    "1.6K Walk/Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -8975,7 +7644,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -8995,9 +7664,9 @@
     10.0
    ],
    "categories": [
-    "3KM FUN RUN",
+    "10K TIMED Run",
     "5 Km TIMED Run",
-    "10K TIMED Run"
+    "3KM FUN RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -9016,17 +7685,17 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "ifinish-Chalo_mumbai",
-   "name": "Chalo Bharat Walkathon - Mumbai Edition 2026",
+   "id": "mm-chalo-bharat-walkathon",
+   "name": "Chalo Bharat Walkathon",
    "date": "2027-01-10",
    "dateTBC": false,
    "endDate": null,
    "city": "Mumbai",
-   "venue": "BKC, Mumbai",
+   "venue": "Mumbai",
    "country": "India",
    "region": "India - West",
    "discipline": "Walk",
@@ -9036,23 +7705,26 @@
     10.0
    ],
    "categories": [
-    "3 KM Walk: Beginner's Path - Mumbai Edition",
+    "3km Run",
+    "5km Run",
+    "10km Run",
+    "10 KM Walk: The Ultimate Stride - Mumbai Edition",
     "5 KM Walk: Stride for Strength - Mumbai Edition",
-    "10 KM Walk: The Ultimate Stride - Mumbai Edition"
+    "3 KM Walk: Beginner's Path - Mumbai Edition"
    ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
    "organizer": "Playfree Sports India",
-   "regOpens": "2026-08-18",
-   "regCloses": "2027-01-05",
-   "status": "Registrations Open",
-   "regLink": "https://www.ifinish.in/running/Chalo_mumbai",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://marathonmitra.com/events/chalo-bharat-walkathon",
    "entry": null,
    "sources": [
     {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/Chalo_mumbai"
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/chalo-bharat-walkathon"
     },
     {
      "name": "IndiaRunning",
@@ -9061,7 +7733,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9079,7 +7751,11 @@
     5.0,
     10.0
    ],
-   "categories": [],
+   "categories": [
+    "Fun Run",
+    "10K Run",
+    "5K Run"
+   ],
    "priceFrom": 599,
    "currency": "INR",
    "priceNote": null,
@@ -9093,11 +7769,15 @@
     {
      "name": "iFinish",
      "url": "https://www.ifinish.in/running/Delhi-Dwarka-1-0"
+    },
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/delhi_dwarka_10_run_35076"
     }
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9119,9 +7799,9 @@
    ],
    "categories": [
     "21.1 KM – Timed Run",
-    "10KM – Timed Run",
+    "3KM – Non-Timed Run",
     "5KM – Timed Run",
-    "3KM – Non-Timed Run"
+    "10KM – Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -9140,7 +7820,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9162,12 +7842,12 @@
     32.0
    ],
    "categories": [
-    "2 KM - FUN RUN",
-    "5KM- NON TIMED RUN",
-    "5KM- TIMED RUN",
-    "10 KM- TIMED RUN",
+    "32 km (20 Miler)",
     "21KM - HALF MARATHON",
-    "32 km (20 Miler)"
+    "10 KM- TIMED RUN",
+    "5KM- TIMED RUN",
+    "5KM- NON TIMED RUN",
+    "2 KM - FUN RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -9190,7 +7870,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9227,7 +7907,128 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "mm-noida-7x-unity-run",
+   "name": "NOIDA 7X UNITY RUN",
+   "date": "2027-01-10",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Noida",
+   "venue": "United Cricket Club, Sector 77, Noida",
+   "country": "India",
+   "region": "India - North",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "3km Run",
+    "5km Run",
+    "10km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "ActifyMe",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://www.citywoofer.com/e/noida-7x-unity-run-event---6th-edition?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadjDwK2T3A2PSfZBETWTL21SzFb5zTuW4M9hdBSAdkGMh9MKMhG6HYDc2yEFQ_aem_EXP7sjYuGEtnBoRwSc08Jg",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/noida-7x-unity-run"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-sakalnagpur10krun-22885",
+   "name": "Nagpur 10K Run",
+   "date": "2027-01-10",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Nagpur",
+   "venue": "Nagpur, Maharashtra, India, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    10.0
+   ],
+   "categories": [
+    "10KM Timed Run",
+    "3KM Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/sakalnagpur10krun-22885",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/sakalnagpur10krun-22885"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-national_youth_day_marathon_2027_50756",
+   "name": "National Youth Day Marathon 2027",
+   "date": "2027-01-10",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Neelam Basha Dargapuram",
+   "venue": "Kamaraj Salai, VIVEKANANDA HOUSE, Marina Beach Road, Neelam Basha Dargapuram, Triplicane, Chennai, Tamil Nadu 600005, India, Tamil Nadu",
+   "country": "India",
+   "region": "India - South",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "Working Professional Pass 10 KM",
+    "Working Professional 5 KM",
+    "Student Pass 10 KM",
+    "Student Pass 5 KM"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/national_youth_day_marathon_2027_50756",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/national_youth_day_marathon_2027_50756"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9247,9 +8048,9 @@
     10.0
    ],
    "categories": [
-    "2K Fun Run",
-    "5K Non Timed Run",
     "5K Timed Run",
+    "5K Non Timed Run",
+    "2K Fun Run",
     "10K Timed Run"
    ],
    "priceFrom": null,
@@ -9269,7 +8070,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9315,7 +8116,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9336,9 +8137,9 @@
     42.2
    ],
    "categories": [
+    "Half Marathon 21KM",
     "10K Run",
     "5K Fun Run",
-    "Half Marathon 21KM",
     "Full Marathon 42KM"
    ],
    "priceFrom": null,
@@ -9358,12 +8159,91 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "fm-the-bhopal-marathon-2027-2027",
-   "name": "The Bhopal Marathon 2027",
+   "id": "mm-servo-haldia-marathon-2027",
+   "name": "SERVO HALDIA MARATHON 2027",
+   "date": "2027-01-10",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Haldia",
+   "venue": "HDC Haldia Helipad Ground, Haldia, West Bengal, India",
+   "country": "India",
+   "region": "India - East & North-East",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "21.1km Run",
+    "10km Run",
+    "5km Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Indian Oil Corporation Limited / Haldia Refinery Employees Club",
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://www.haldiamarathon.com/index.php#about",
+   "entry": null,
+   "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/servo-haldia-marathon-2027"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ifinish-SVR27",
+   "name": "Swamy Vivekananda Run - Run for Nature, Run for Nation ( Village Edition - 2)",
+   "date": "2027-01-10",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Warangal",
+   "venue": "RDF School - Kalleda ( Village), Parvathagiri",
+   "country": "India",
+   "region": "India - South",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    21.1
+   ],
+   "categories": [],
+   "priceFrom": 500,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "RDF",
+   "regOpens": "2026-11-10",
+   "regCloses": "2027-01-04",
+   "status": "Registrations Open",
+   "regLink": "https://www.ifinish.in/running/SVR27",
+   "entry": null,
+   "sources": [
+    {
+     "name": "iFinish",
+     "url": "https://www.ifinish.in/running/SVR27"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "mm-the-bhopal-marathon-2027",
+   "name": "THE BHOPAL MARATHON 2027",
    "date": "2027-01-10",
    "dateTBC": false,
    "endDate": null,
@@ -9379,17 +8259,27 @@
     10.0,
     21.1
    ],
-   "categories": [],
+   "categories": [
+    "1.5km Run",
+    "3km Run",
+    "5km Run",
+    "10km Run",
+    "21km Run"
+   ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": null,
+   "organizer": "Progressive Motion Network",
    "regOpens": null,
    "regCloses": null,
    "status": "Check Organiser",
-   "regLink": null,
+   "regLink": "https://marathonmitra.com/events/the-bhopal-marathon-2027",
    "entry": null,
    "sources": [
+    {
+     "name": "MarathonMitra",
+     "url": "https://marathonmitra.com/events/the-bhopal-marathon-2027"
+    },
     {
      "name": "FatMarathoner calendar",
      "url": "https://fatmarathoner.com/upcoming-marathon-calendar-india/"
@@ -9397,7 +8287,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9480,46 +8370,8 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
-  },
-  {
-   "id": "ifinish-SVR27",
-   "name": "Swamy Vivekananda Run - Run for Nature, Run for Nation ( Village Edition - 2)",
-   "date": "2027-01-12",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Warangal",
-   "venue": "RDF School - Kalleda ( Village), Parvathagiri",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    5.0,
-    21.1
-   ],
-   "categories": [],
-   "priceFrom": 500,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "RDF",
-   "regOpens": "2026-11-10",
-   "regCloses": "2027-01-04",
-   "status": "Registrations Open",
-   "regLink": "https://www.ifinish.in/running/SVR27",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/SVR27"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": [
-    "Environment"
-   ]
   },
   {
    "id": "fm-run-for-soldiers-indian-army-day-marathon-2027-2027",
@@ -9556,7 +8408,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Armed forces welfare"
    ]
@@ -9578,9 +8430,9 @@
     10.0
    ],
    "categories": [
-    "3K FUN RUN OPEN TO ALL",
     "5K RUN OPEN TO ALL ( TIMING CHIP )",
-    "10K RUN OPEN TO ALL ( TIMING CHIP )"
+    "10K RUN OPEN TO ALL ( TIMING CHIP )",
+    "3K FUN RUN OPEN TO ALL"
    ],
    "priceFrom": 649,
    "currency": "INR",
@@ -9603,7 +8455,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment",
     "Awareness"
@@ -9681,7 +8533,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9702,10 +8554,10 @@
     21.1
    ],
    "categories": [
-    "3 Km Fun Run",
     "5 Km Timed Run",
     "10km Timed Run",
-    "Half Marathon 21 km"
+    "Half Marathon 21 km",
+    "3 Km Fun Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -9724,7 +8576,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9745,10 +8597,10 @@
     21.1
    ],
    "categories": [
-    "2KM RUN – FUN RUN(Non-Timed Run)",
-    "5KM RUN – FITNESS RUN(Timed Run)",
+    "21.1KM RUN – LEGENDS RUN(Timed Run)",
     "10KM RUN – EMPOWER RUN(Timed Run)",
-    "21.1KM RUN – LEGENDS RUN(Timed Run)"
+    "5KM RUN – FITNESS RUN(Timed Run)",
+    "2KM RUN – FUN RUN(Non-Timed Run)"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -9771,7 +8623,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9791,9 +8643,9 @@
     21.1
    ],
    "categories": [
-    "MHM 5KM",
+    "MHM 21KM",
     "MHM 10KM",
-    "MHM 21KM"
+    "MHM 5KM"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -9812,7 +8664,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9833,8 +8685,8 @@
     10.0
    ],
    "categories": [
-    "2K Fun Run",
     "3K Fun Run",
+    "2K Fun Run",
     "5K Timed Run",
     "10K Timed Run"
    ],
@@ -9855,7 +8707,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9941,7 +8793,46 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-chhatrapatisambhajinagar10krun-23325",
+   "name": "Chhatrapati Sambhaji Nagar 10k Run",
+   "date": "2027-01-24",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Garkheda",
+   "venue": "V85V+FCM, Garkheda, Chhatrapati Sambhajinagar, Maharashtra 431009, India, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    10.0
+   ],
+   "categories": [
+    "10Km Run",
+    "3Km Family Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/chhatrapatisambhajinagar10krun-23325",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/chhatrapatisambhajinagar10krun-23325"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -9980,7 +8871,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10028,7 +8919,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10066,7 +8957,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10086,8 +8977,8 @@
     10.0
    ],
    "categories": [
-    "3 KM Run",
     "5 KM Timed Run",
+    "3 KM Run",
     "10 KM Timed Run",
     "3K FUN RUN OPEN",
     "5K TIMED OPEN",
@@ -10114,7 +9005,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10158,7 +9049,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10178,10 +9069,10 @@
     10.0
    ],
    "categories": [
-    "2K Fun Run",
     "5K Non Timed Run",
-    "5K Timed Run",
-    "10K Timed Run"
+    "2K Fun Run",
+    "10K Timed Run",
+    "5K Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -10200,53 +9091,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ifinish-Suratrun26",
-   "name": "News18 Run - Surat",
-   "date": "2027-01-24",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Surat",
-   "venue": "VNSGU Ground, Surat",
-   "country": "India",
-   "region": "India - West",
-   "discipline": "Road",
-   "distances": [
-    2.0,
-    5.0,
-    10.0
-   ],
-   "categories": [
-    "2KM Run",
-    "5KM Fun Run",
-    "5K Timed Run",
-    "10KM Run"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": "TE SPORTS FITNESS",
-   "regOpens": "2026-10-21",
-   "regCloses": "2027-01-22",
-   "status": "Registrations Open",
-   "regLink": "https://www.ifinish.in/running/Suratrun26",
-   "entry": null,
-   "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/Suratrun26"
-    },
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/news18_run__surat_60881"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10266,10 +9111,10 @@
     21.1
    ],
    "categories": [
-    "5 KM NON TIMED RUN",
-    "5 Km TIMED Run",
+    "Half Marathon 21.1 Km",
     "10K TIMED Run",
-    "Half Marathon 21.1 Km"
+    "5 Km TIMED Run",
+    "5 KM NON TIMED RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -10296,7 +9141,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10333,7 +9178,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10373,7 +9218,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Health"
    ]
@@ -10416,7 +9261,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10453,7 +9298,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10489,7 +9334,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10526,7 +9371,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10567,7 +9412,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10587,12 +9432,12 @@
     60.0
    ],
    "categories": [
-    "DEFENCE 10KM",
-    "DEFENCE 30KM",
-    "DEFENCE 60KM",
-    "GENERAL 10KM",
     "GENERAL 30KM",
-    "GENERAL 60KM"
+    "DEFENCE 30KM",
+    "GENERAL 10KM",
+    "DEFENCE 10KM",
+    "GENERAL 60KM",
+    "DEFENCE 60KM"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -10611,7 +9456,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10634,10 +9479,10 @@
     21.1
    ],
    "categories": [
-    "FunChaser 3K Non Timed BIB",
-    "Chase 5K Timed BIB Run",
     "Chase 10K Timed BIB Run",
-    "Chase Half Marathon - Timed BIB Run"
+    "FunChaser 2K Non Timed BIB",
+    "Chase Half Marathon - Timed BIB Run",
+    "Chase 5K Timed BIB Run"
    ],
    "priceFrom": 800,
    "currency": "INR",
@@ -10660,7 +9505,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10680,9 +9525,9 @@
     21.1
    ],
    "categories": [
-    "5KM TIMED RUN",
     "10KM Timed Run",
-    "21.1KM Half Marathon (Timed Run)"
+    "21.1KM Half Marathon (Timed Run)",
+    "5KM TIMED RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -10701,7 +9546,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10742,7 +9587,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment"
    ]
@@ -10787,7 +9632,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10822,50 +9667,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
-   "causes": []
-  },
-  {
-   "id": "ir-kannur_beach_run_2026_54111",
-   "name": "Kannur Beach Run 2027",
-   "date": "2027-01-31",
-   "dateTBC": false,
-   "endDate": null,
-   "city": "Payyambalam",
-   "venue": "Payyambalam, Kannur, Kerala, India, Kerala",
-   "country": "India",
-   "region": "India - South",
-   "discipline": "Road",
-   "distances": [
-    3.0,
-    10.0,
-    21.1
-   ],
-   "categories": [
-    "3K, 10K, 21K"
-   ],
-   "priceFrom": null,
-   "currency": "INR",
-   "priceNote": null,
-   "organizer": null,
-   "regOpens": null,
-   "regCloses": null,
-   "status": "Check Organiser",
-   "regLink": "https://indiarunning.com/events/kannur_beach_run_2026_54111",
-   "entry": null,
-   "sources": [
-    {
-     "name": "IndiaRunning",
-     "url": "https://indiarunning.com/events/kannur_beach_run_2026_54111"
-    },
-    {
-     "name": "Official site",
-     "url": "http://www.kannurbeachrun.com"
-    }
-   ],
-   "tier": "community",
-   "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10903,7 +9705,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10944,7 +9746,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -10979,7 +9781,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11000,9 +9802,9 @@
     10.0
    ],
    "categories": [
-    "2K Fun Run",
-    "3K Fun Run",
     "5K Timed Run",
+    "3K Fun Run",
+    "2K Fun Run",
     "10K Timed Run"
    ],
    "priceFrom": null,
@@ -11022,7 +9824,53 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ifinish-Suratrun26",
+   "name": "News18 Run - Surat",
+   "date": "2027-01-31",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Surat",
+   "venue": "VNSGU Ground, Surat",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [
+    2.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "2KM Run",
+    "5KM Fun Run",
+    "10KM Run",
+    "5K Timed Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "TE SPORTS FITNESS",
+   "regOpens": "2026-10-21",
+   "regCloses": "2027-01-28",
+   "status": "Registrations Open",
+   "regLink": "https://www.ifinish.in/running/Suratrun26",
+   "entry": null,
+   "sources": [
+    {
+     "name": "iFinish",
+     "url": "https://www.ifinish.in/running/Suratrun26"
+    },
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/news18_run__surat_60881"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11038,10 +9886,10 @@
    "discipline": "Trail / Ultra",
    "distances": [],
    "categories": [
-    "3-Hour Solo Run",
     "6-Hour Solo Run",
-    "3-Hour Relay Run (2 Members)",
-    "6-Hour Relay Run (2 Members)"
+    "6-Hour Relay Run (2 Members)",
+    "3-Hour Solo Run",
+    "3-Hour Relay Run (2 Members)"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -11064,7 +9912,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11085,11 +9933,11 @@
     10.0
    ],
    "categories": [
-    "Revolution 5K-Timed Run",
+    "Revolution 10K-Timed Run",
     "Revolution 3K -Non Timed",
-    "1.5 KM Adult Non Timed",
     "1.5 KM Kids -Non Timed",
-    "Revolution 10K-Timed Run"
+    "Revolution 5K-Timed Run",
+    "1.5 KM Adult Non Timed"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -11108,7 +9956,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11147,10 +9995,45 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Charity & fundraising"
    ]
+  },
+  {
+   "id": "ir-run2cure_ghatkopar_marathon_2027_49516",
+   "name": "Run2cure Ghatkopar Marathon 2027",
+   "date": "2027-01-31",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Pant Nagar",
+   "venue": "Om Gayatri flat, Arun Kumar Vaidya Maidan, r n, Ramanarayan Narkar Marg, opp. gen, Pant Nagar, Ghatkopar East, Mumbai, Maharashtra 400075, India, Maharashtra",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [],
+   "categories": [
+    "Single pass"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/run2cure_ghatkopar_marathon_2027_49516",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/run2cure_ghatkopar_marathon_2027_49516"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
   },
   {
    "id": "fm-the-unity-ultra-run-2027-2027",
@@ -11186,7 +10069,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11223,7 +10106,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11262,7 +10145,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Health",
     "Awareness"
@@ -11302,7 +10185,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11340,7 +10223,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11361,8 +10244,8 @@
    ],
    "categories": [
     "3K RUN",
-    "5K RUN",
-    "10K RUN"
+    "10K RUN",
+    "5K RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -11385,7 +10268,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11405,10 +10288,10 @@
     10.0
    ],
    "categories": [
-    "Sankirtan 3K Walk",
-    "Bhakti 5K Run (Non-Timed)",
+    "Harinaam 10K Run (Timed)",
     "Bhakti 5K Run (Timed)",
-    "Harinaam 10K Run (Timed)"
+    "Bhakti 5K Run (Non-Timed)",
+    "Sankirtan 3K Walk"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -11435,7 +10318,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11455,12 +10338,12 @@
     21.1
    ],
    "categories": [
-    "5K",
     "10K",
     "Half Marathon",
+    "5K",
+    "Half Marathon - Defence Personnel Only",
     "5K - Defence Personnel Only",
-    "10K - Defence Personnel Only",
-    "Half Marathon - Defence Personnel Only"
+    "10K - Defence Personnel Only"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -11479,7 +10362,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11499,8 +10382,8 @@
     10.0
    ],
    "categories": [
+    "5k Timed Run",
     "3K Fun Run",
-    "5k Timed Runn",
     "10k-Timed Run"
    ],
    "priceFrom": null,
@@ -11520,7 +10403,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11560,7 +10443,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11598,7 +10481,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11637,7 +10520,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11670,7 +10553,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11712,7 +10595,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11732,9 +10615,9 @@
     21.1
    ],
    "categories": [
-    "5k Time Run",
+    "Half Marathon 21.1k",
     "10k Timed Run",
-    "Half Marathon 21.1k"
+    "5k Time Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -11753,8 +10636,49 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
+  },
+  {
+   "id": "ir-run_to_save_lives_20_on_world_cancer_day_39792",
+   "name": "Run to Save Lives 2.0 on World Cancer Day",
+   "date": "2027-02-07",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Greater Noida",
+   "venue": "Yamuna Expy, Greater Noida, Uttar Pradesh 201312, India, Uttar Pradesh",
+   "country": "India",
+   "region": "India - North",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0
+   ],
+   "categories": [
+    "05 Km Green Noida Run",
+    "3 Km Fun Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/run_to_save_lives_20_on_world_cancer_day_39792",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/run_to_save_lives_20_on_world_cancer_day_39792"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": [
+    "Health"
+   ]
   },
   {
    "id": "ifinish-Wilsonultra_26",
@@ -11807,7 +10731,44 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ifinish-Yadagiri_27",
+   "name": "Yadagirigutta Temple Run 2027",
+   "date": "2027-02-07",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Hyderabad",
+   "venue": "Yadagirigutta Temple",
+   "country": "India",
+   "region": "India - South",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "Telangana Runners",
+   "regOpens": "2026-11-24",
+   "regCloses": "2027-02-04",
+   "status": "Registrations Open",
+   "regLink": "https://www.ifinish.in/running/Yadagiri_27",
+   "entry": null,
+   "sources": [
+    {
+     "name": "iFinish",
+     "url": "https://www.ifinish.in/running/Yadagiri_27"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11846,7 +10807,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11867,11 +10828,11 @@
    ],
    "categories": [
     "3K Run - Early Bird",
-    "5K Run - Early Bird",
-    "3K Run - Regular",
+    "10K Run - Regular",
     "5K Run - Regular",
+    "3K Run - Regular",
     "10K Run - Early Bird",
-    "10K Run - Regular"
+    "5K Run - Early Bird"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -11890,7 +10851,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11910,10 +10871,10 @@
     42.2
    ],
    "categories": [
-    "Half Marathon",
+    "Full Marathon (applicants residing outside India)",
     "Half Marathon (applicants residing outside India)",
     "Full Marathon",
-    "Full Marathon (applicants residing outside India)"
+    "Half Marathon"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -11936,7 +10897,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -11974,7 +10935,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12012,7 +10973,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12054,7 +11015,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment"
    ]
@@ -12078,8 +11039,8 @@
    "categories": [
     "2KM Run",
     "5KM Fun Run",
-    "5K Timed Run",
-    "10KM Timed Run"
+    "10KM Timed Run",
+    "5K Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -12102,7 +11063,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12123,11 +11084,11 @@
     21.1
    ],
    "categories": [
-    "10KM - Chip Run",
-    "10 Miles - Chip Run",
-    "5KM - Chip Run",
     "Fun Run/Walk- (10km, 5km, 3km) Non Chip",
-    "21.1 KM Half Marathon Chip Run"
+    "10KM - Chip Run",
+    "21.1 KM Half Marathon Chip Run",
+    "10 Miles - Chip Run",
+    "5KM - Chip Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -12150,7 +11111,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12171,10 +11132,10 @@
     21.1
    ],
    "categories": [
-    "3Km Fun Run",
     "5Km Timed Event",
     "10Km Timed Event",
-    "21Km Timed Event"
+    "21Km Timed Event",
+    "3Km Fun Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -12197,7 +11158,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12234,7 +11195,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12271,17 +11232,17 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "ifinish-chalo_delhi",
-   "name": "Chalo Bharat Walkathon - Delhi Edition 2027",
+   "id": "ir-chalo_bharat_walkathon_delhi_edition_2027_45654",
+   "name": "Chalo Bharat Walkathon Delhi Edition 2027",
    "date": "2027-02-21",
    "dateTBC": false,
    "endDate": null,
    "city": "Delhi",
-   "venue": "To be announced soon",
+   "venue": "Delhi, India, Delhi",
    "country": "India",
    "region": "India - North",
    "discipline": "Walk",
@@ -12291,24 +11252,20 @@
     10.0
    ],
    "categories": [
-    "3 KM Walk: Beginner's Path - Delhi Edition",
     "5 KM Walk: Stride for Strength - Delhi Edition",
+    "3 KM Walk: Beginner's Path - Delhi Edition",
     "10 KM Walk: The Ultimate Stride - Delhi Edition"
    ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": "Playfree Sports India",
-   "regOpens": "2026-08-19",
-   "regCloses": "2027-02-18",
-   "status": "Registrations Open",
-   "regLink": "https://www.ifinish.in/running/chalo_delhi",
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/chalo_bharat_walkathon_delhi_edition_2027_45654",
    "entry": null,
    "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/chalo_delhi"
-    },
     {
      "name": "IndiaRunning",
      "url": "https://indiarunning.com/events/chalo_bharat_walkathon_delhi_edition_2027_45654"
@@ -12320,7 +11277,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12355,7 +11312,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12392,7 +11349,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12428,7 +11385,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12466,7 +11423,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12507,7 +11464,48 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-kivoindia_half_marathon__run_for_crime_free_india_43203",
+   "name": "KivoIndia Half Marathon - Run for Crime Free India",
+   "date": "2027-02-21",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Dwarka",
+   "venue": "Dwarka, Delhi",
+   "country": "India",
+   "region": "India - North",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "10KM Timed Run",
+    "21 KM Half Marathon",
+    "5KM Timed Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/kivoindia_half_marathon__run_for_crime_free_india_43203",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/kivoindia_half_marathon__run_for_crime_free_india_43203"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12548,7 +11546,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12593,7 +11591,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12649,10 +11647,10 @@
     10.0
    ],
    "categories": [
-    "3KM FUN RUN Non Timed",
+    "10K TIMED - Age 16-49",
     "5KM TIMED RUN-50 above",
     "5KM TIMED RUN-16yrs to 49yrs",
-    "10K TIMED - Age 16-49",
+    "3KM FUN RUN Non Timed",
     "10KM TIMED RUN-50yrs above"
    ],
    "priceFrom": null,
@@ -12672,7 +11670,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12710,7 +11708,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12730,9 +11728,9 @@
     10.0
    ],
    "categories": [
+    "10K Mini Marathon",
     "3K Fun Run",
-    "5K City Run",
-    "10K Mini Marathon"
+    "5K City Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -12759,7 +11757,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12841,7 +11839,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12863,14 +11861,14 @@
     10.0
    ],
    "categories": [
-    "2K KIDS RUN",
-    "1K KIDS RUN",
-    "2K Freestyle Costume run",
-    "3KM Walkathon",
-    "5K FUN RUN",
-    "5K TIMED RUN",
     "10K TIMED RUN",
-    "10K FUN RUN"
+    "2K KIDS RUN",
+    "3KM Walkathon",
+    "5K TIMED RUN",
+    "5K FUN RUN",
+    "10K FUN RUN",
+    "2K Freestyle Costume run",
+    "1K KIDS RUN"
    ],
    "priceFrom": 3000,
    "currency": "INR",
@@ -12893,7 +11891,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12913,10 +11911,10 @@
     21.1
    ],
    "categories": [
-    "5 KM - Fun Run",
-    "5 KM - Timed Run",
+    "21.097 KM - Half Marathon",
     "10 KM - Timed Run",
-    "21.097 KM - Half Marathon"
+    "5 KM - Timed Run",
+    "5 KM - Fun Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -12935,7 +11933,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -12974,7 +11972,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13009,7 +12007,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13028,10 +12026,10 @@
     21.1
    ],
    "categories": [
-    "Heritage 10K",
-    "Jalsa Run",
     "Kutumb Run",
-    "Sabarmati 21.1K"
+    "Sabarmati 21.1K",
+    "Heritage 10K",
+    "Jalsa Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -13050,7 +12048,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13071,8 +12069,8 @@
     21.1
    ],
    "categories": [
-    "3K FUN RUN OPEN TO ALL",
     "5K RUN TIMING CHIP ( OPEN TO ALL )",
+    "3K FUN RUN OPEN TO ALL",
     "10K RUN TIMING CHIP ( OPEN TO ALL )",
     "21K HALF MARATHON ( TIMING CHIP )"
    ],
@@ -13101,7 +12099,40 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ifinish-RunForHer",
+   "name": "Run For Her Stadium Run 2nd Edition",
+   "date": "2027-03-07",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Bhopal",
+   "venue": "TT Nagar Stadium",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [],
+   "categories": [],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": "SHINING EVENTS AND SPORTS MANAGEMENT",
+   "regOpens": "2026-12-01",
+   "regCloses": "2027-03-01",
+   "status": "Opening Soon",
+   "regLink": "https://www.ifinish.in/running/RunForHer",
+   "entry": null,
+   "sources": [
+    {
+     "name": "iFinish",
+     "url": "https://www.ifinish.in/running/RunForHer"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13138,7 +12169,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Hunger & poverty"
    ]
@@ -13209,7 +12240,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13249,7 +12280,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13289,17 +12320,17 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
-   "id": "ifinish-chalo_bengaluru",
-   "name": "Chalo Bharat Walkathon - Bengaluru Edition 2026",
+   "id": "ir-chalo_bharat_walkathon_bengaluru_edition_2026_43370",
+   "name": "Chalo Bharat Walkathon Bengaluru Edition 2027",
    "date": "2027-03-14",
    "dateTBC": false,
    "endDate": null,
    "city": "Bengaluru",
-   "venue": "To be announced soon",
+   "venue": "Bengaluru, Karnataka, India, Karnataka",
    "country": "India",
    "region": "India - South",
    "discipline": "Walk",
@@ -13309,24 +12340,20 @@
     10.0
    ],
    "categories": [
-    "3 KM Walk: Beginner's Path - Bengaluru Edition",
+    "10 KM Walk: The Ultimate Stride - Bengaluru Edition",
     "5 KM Walk: Stride for Strength - Bengaluru Edition",
-    "10 KM Walk: The Ultimate Stride - Bengaluru Edition"
+    "3 KM Walk: Beginner's Path - Bengaluru Edition"
    ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": "Playfree Sports India",
-   "regOpens": "2026-08-18",
-   "regCloses": "2027-03-08",
-   "status": "Registrations Open",
-   "regLink": "https://www.ifinish.in/running/chalo_bengaluru",
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/chalo_bharat_walkathon_bengaluru_edition_2026_43370",
    "entry": null,
    "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/chalo_bengaluru"
-    },
     {
      "name": "IndiaRunning",
      "url": "https://indiarunning.com/events/chalo_bharat_walkathon_bengaluru_edition_2026_43370"
@@ -13334,7 +12361,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13372,7 +12399,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13393,10 +12420,10 @@
     50.0
    ],
    "categories": [
-    "5 KM - Fun Run",
-    "10 KM - Timed Run",
     "25 KM - Timed Run",
-    "50 KM - Ulta Run"
+    "5 KM - Fun Run",
+    "50 KM - Ulta Run",
+    "10 KM - Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -13419,7 +12446,53 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-velachery_womens_day_run_17364",
+   "name": "VELACHERY WOMEN'S DAY RUN",
+   "date": "2027-03-14",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Subramaniam Colony",
+   "venue": "Velachery Railway Station, Velachery Main Rd, Subramaniam Colony, Bhuvaneshwari Nagar, Velachery, Chennai, Tamil Nadu 600042, India, Tamil Nadu",
+   "country": "India",
+   "region": "India - South",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "3KM X 4 RELAY (OPEN)",
+    "10 KM (50+ YEARS)",
+    "5 KM (50+ YEARS)",
+    "10 KM (17-30 YEARS )",
+    "3 KM BELOW 16 YEARS",
+    "5 KM (17-30 YEARS )",
+    "5 KM (31-49 YEARS )",
+    "10 KM (31-49 YEARS )"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/velachery_womens_day_run_17364",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/velachery_womens_day_run_17364"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13441,9 +12514,9 @@
    ],
    "categories": [
     "5km Fitness run (Non Time run)",
-    "3km Family Run (non time run)",
     "10km Performance Timed run",
-    "21km Half Marathon timed Run - Elite Endurance"
+    "21km Half Marathon timed Run - Elite Endurance",
+    "3km Family Run (non time run)"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -13462,7 +12535,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13499,7 +12572,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13536,7 +12609,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Hunger & poverty"
    ]
@@ -13558,11 +12631,11 @@
     10.0
    ],
    "categories": [
+    "10K RUN ( 50+ AGE CATEGORY TIMED BIB )",
     "3K FUN RUN",
     "5K RUN ( 50+ AGE CATEGORY TIMED BIB )",
-    "5K RUN ( 17 TO 49 YEARS BELOW TIMED BIB )",
-    "10K RUN ( 50+ AGE CATEGORY TIMED BIB )",
-    "10K RUN ( 17 TO 49 YEARS BELOW TIMED BIB )"
+    "10K RUN ( 17 TO 49 YEARS BELOW TIMED BIB )",
+    "5K RUN ( 17 TO 49 YEARS BELOW TIMED BIB )"
    ],
    "priceFrom": 799,
    "currency": "INR",
@@ -13589,7 +12662,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13631,7 +12704,7 @@
   },
   {
    "id": "ifinish-Fresh_2026",
-   "name": "Freshathon Winter Rush – Paint the City Red",
+   "name": "Freshathon Shine India - Hyderabad Edition 2",
    "date": "2027-03-28",
    "dateTBC": false,
    "endDate": null,
@@ -13662,7 +12735,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13683,10 +12756,10 @@
     21.1
    ],
    "categories": [
-    "3K Fun Run",
-    "5Km Timed Event",
     "10Km Timed Event",
-    "21Km Timed Event"
+    "5Km Timed Event",
+    "21Km Timed Event",
+    "3K Fun Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -13713,7 +12786,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13755,7 +12828,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": [
     "Environment"
    ]
@@ -13867,13 +12940,60 @@
    "causes": []
   },
   {
-   "id": "ifinish-chalo_Pune",
-   "name": "Chalo Bharat Walkathon - Pune Edition 2027",
+   "id": "ir-bhujalvayuhalfmarathon4thedition-57567",
+   "name": "Bhujalvayu Half Marathon 4th Edition",
+   "date": "2027-04-11",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Sector 19",
+   "venue": "Amerix Hospital, opposite Welcomhotel, Sector 19, Dwarka, Delhi, 110075, India, Delhi",
+   "country": "India",
+   "region": "India - North",
+   "discipline": "Road",
+   "distances": [
+    3.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "3.0 K.M. Family Run",
+    "Half Marathon 21 K.M.",
+    "10 K.M. Run",
+    "5 K.M. Run",
+    "10.0 KM (wihtout T-Shirt)",
+    "5.0 KM (without T-Shirt)",
+    "21.1 KM (without T-shirt)",
+    "3.0 K.M. Family Run (without T-Shirt)"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/bhujalvayuhalfmarathon4thedition-57567",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/bhujalvayuhalfmarathon4thedition-57567"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-chalo_bharat_walkathon_pune_edition_2027_43932",
+   "name": "Chalo Bharat Walkathon Pune Edition 2027",
    "date": "2027-04-11",
    "dateTBC": false,
    "endDate": null,
    "city": "Pune",
-   "venue": "To be announced soon",
+   "venue": "Pune, Maharashtra, India, Maharashtra",
    "country": "India",
    "region": "India - West",
    "discipline": "Walk",
@@ -13883,24 +13003,20 @@
     10.0
    ],
    "categories": [
-    "3 KM Walk: Beginner's Path - Pune Edition",
     "5 KM Walk: Stride for Strength - Pune Edition",
-    "10 KM Walk: The Ultimate Stride - Pune Edition"
+    "10 KM Walk: The Ultimate Stride - Pune Edition",
+    "3 KM Walk: Beginner's Path - Pune Edition"
    ],
    "priceFrom": null,
    "currency": "INR",
    "priceNote": null,
-   "organizer": "Playfree Sports India",
-   "regOpens": "2026-08-18",
-   "regCloses": "2027-04-05",
-   "status": "Registrations Open",
-   "regLink": "https://www.ifinish.in/running/chalo_Pune",
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/chalo_bharat_walkathon_pune_edition_2027_43932",
    "entry": null,
    "sources": [
-    {
-     "name": "iFinish",
-     "url": "https://www.ifinish.in/running/chalo_Pune"
-    },
     {
      "name": "IndiaRunning",
      "url": "https://indiarunning.com/events/chalo_bharat_walkathon_pune_edition_2027_43932"
@@ -13908,7 +13024,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13946,7 +13062,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -13967,10 +13083,10 @@
     21.1
    ],
    "categories": [
-    "2 KM - Fun Run",
+    "21.097 KM - Half Marathon",
     "5 KM - Fun Run",
-    "10 KM - Timed Run",
-    "21.097 KM - Half Marathon"
+    "2 KM - Fun Run",
+    "10 KM - Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -13989,7 +13105,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14069,7 +13185,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14107,7 +13223,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14204,9 +13320,9 @@
     21.1
    ],
    "categories": [
-    "5KM TIMED RUN",
+    "21.097KM Half Marathon Timed Run",
     "10KM TIMED RUN",
-    "21.097KM Half Marathon Timed Run"
+    "5KM TIMED RUN"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -14225,7 +13341,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14258,7 +13374,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14281,12 +13397,12 @@
     100.0
    ],
    "categories": [
-    "5km Special Finisher Medal+ T-Shirt + Hydration+ E-certificate",
-    "10km Special Finisher Medal + T-Shirt +Hydration+ E-certificate",
     "21.1km Special Finisher Medal + T-Shirt + Hydration+ E-certificate",
-    "50km Ultra Marathon Special Finisher Medal + T-Shirt +Hydration+ E-certificate",
     "75km Ultra Marathon Special Finisher Medal + T-Shirt +Hydration+ E-certificate",
-    "100km Ultra Marathon Special Finisher Medal + T-Shirt +Hydration+ E-certificate"
+    "100km Ultra Marathon Special Finisher Medal + T-Shirt +Hydration+ E-certificate",
+    "10km Special Finisher Medal + T-Shirt +Hydration+ E-certificate",
+    "5km Special Finisher Medal+ T-Shirt + Hydration+ E-certificate",
+    "50km Ultra Marathon Special Finisher Medal + T-Shirt +Hydration+ E-certificate"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -14309,7 +13425,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14419,7 +13535,46 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
+   "id": "ir-millennium_city_run_2nd_edition_68623",
+   "name": "MILLENNIUM CITY RUN -2nd Edition-",
+   "date": "2027-06-06",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Gurugram",
+   "venue": "Gurugram, Haryana, India, Haryana",
+   "country": "India",
+   "region": "India - North",
+   "discipline": "Road",
+   "distances": [
+    5.0,
+    10.0
+   ],
+   "categories": [
+    "10KM Timed Run",
+    "5KM Timed Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/millennium_city_run_2nd_edition_68623",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/millennium_city_run_2nd_edition_68623"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14455,7 +13610,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14638,7 +13793,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14659,8 +13814,8 @@
    ],
    "categories": [
     "5KM Timed Run",
-    "10KM Timed Run",
-    "21.097"
+    "21.097 Half Marathon Timed Run",
+    "10KM Timed Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -14679,7 +13834,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14717,7 +13872,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -14753,7 +13908,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
@@ -15074,6 +14229,50 @@
    "causes": []
   },
   {
+   "id": "ir-dehradun_half_marathon_2027__14th_edition_46381",
+   "name": "Dehradun Half Marathon 2027 - 14th Edition",
+   "date": "2027-09-26",
+   "dateTBC": false,
+   "endDate": null,
+   "city": "Raipur",
+   "venue": "Thano Rd, Raipur, Dehradun, Uttarakhand 248008, India, Uttarakhand",
+   "country": "India",
+   "region": "India - West",
+   "discipline": "Road",
+   "distances": [
+    2.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "categories": [
+    "21.097 KM - Half Marathon",
+    "10 KM - Timed Run",
+    "5 KM - Timed Run",
+    "5 KM - Fun Run",
+    "2 KM - Fun Run"
+   ],
+   "priceFrom": null,
+   "currency": "INR",
+   "priceNote": null,
+   "organizer": null,
+   "regOpens": null,
+   "regCloses": null,
+   "status": "Check Organiser",
+   "regLink": "https://indiarunning.com/events/dehradun_half_marathon_2027__14th_edition_46381",
+   "entry": null,
+   "sources": [
+    {
+     "name": "IndiaRunning",
+     "url": "https://indiarunning.com/events/dehradun_half_marathon_2027__14th_edition_46381"
+    }
+   ],
+   "tier": "community",
+   "notes": null,
+   "lastChecked": "2026-11-30",
+   "causes": []
+  },
+  {
    "id": "ir-chasegurugramhalfmarathon2026-23209",
    "name": "Chase Gurugram Half Marathon",
    "date": "2027-10-03",
@@ -15093,8 +14292,8 @@
    "categories": [
     "FunChaser 2K Non Timed BIB",
     "Chase 5K Timed BIB Run",
-    "Chase 10K Timed BIB Run",
-    "Chase Half Marathon - Timed BIB Run"
+    "Chase Half Marathon - Timed BIB Run",
+    "Chase 10K Timed BIB Run"
    ],
    "priceFrom": null,
    "currency": "INR",
@@ -15113,7 +14312,7 @@
    ],
    "tier": "community",
    "notes": null,
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-11-30",
    "causes": []
   },
   {
