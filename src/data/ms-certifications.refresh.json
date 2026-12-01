@@ -1,6 +1,6 @@
 {
- "lastRefreshed": "2026-11-01",
- "nextRefresh": "2026-12-01",
+ "lastRefreshed": "2026-12-01",
+ "nextRefresh": "2027-01-01",
  "baseline": "2026-10-31",
  "source": "Microsoft Learn: credentials browse API, certification pages, study guides, retirement schedule",
  "certs": [
@@ -69,7 +69,7 @@
     ],
     [
      "Optimize AI-driven sales",
-     "20–25",
+     "25–30",
      [
       "Design an AI-first sales strategy",
       "Prepare to deploy agents",
@@ -86,16 +86,15 @@
     ],
     [
      "Develop deals by using intelligent opportunity research",
-     "25–30",
+     "15–20",
      [
       "Optimize opportunity management",
-      "Automate deal closing by using the Sales Close Agent",
       "Gather intelligence on sales deals by using the Sales Research Agent"
      ]
     ],
     [
      "Extend and enhance Sales",
-     "10–15",
+     "15–20",
      [
       "Configure supporting apps and services",
       "Expand the sales footprint by using Microsoft Power Platform"
@@ -121,7 +120,7 @@
      "15–20",
      [
       "Implement Dynamics 365 Contact Center",
-      "Deploy Dynamics 365 Contact Center",
+      "Administer Dynamics 365 Contact Center",
       "Manage users"
      ]
     ],
@@ -350,26 +349,25 @@
    "skills": [
     [
      "Plan and configure agent solutions",
-     "30–35",
+     "50–55",
      [
       "Plan an agent solution",
-      "Create and monitor agent flows in Copilot Studio",
-      "Configure topics"
+      "Create and configure workflows",
+      "Create and manage skills",
+      "Configure agent identity, instructions, and behavior"
      ]
     ],
     [
      "Integrate and extend agents in Copilot Studio",
-     "40–45",
+     "20–25",
      [
-      "Connect to enterprise knowledge sources",
-      "Add tools to agents",
-      "Configure multi-agent collaboration from Copilot Studio",
-      "Integrate agents with Azure"
+      "Extend agents by using tools and enterprise data",
+      "Configure multi-agent collaboration in Copilot Studio"
      ]
     ],
     [
      "Test and manage agents",
-     "20–25",
+     "25–30",
      [
       "Evaluate agent performance",
       "Implement application lifecycle management (ALM) for agents in Copilot Studio"
@@ -492,7 +490,7 @@
      "Identify benefits, capabilities, and opportunities for Microsoft’s AI apps and services",
      "35–40",
      [
-      "Identify benefits and capabilities of Microsoft 365 Copilot and Microsoft Copilot",
+      "Identify benefits and capabilities of Microsoft Copilot",
       "Identify benefits and capabilities of Foundry Tools"
      ]
     ],
@@ -1019,7 +1017,7 @@
     "Role-based"
    ],
    "roles": "DevOps Engineer",
-   "retire": null,
+   "retire": "2027-02-01",
    "skills": [
     [
      "Design and implement processes and communications",
@@ -1423,38 +1421,28 @@
    "retire": null,
    "skills": [
     [
-     "Plan, implement, and manage a solution for data analytics",
-     "10–15",
+     "Maintain a data analytics solution",
+     "25–30",
      [
-      "Plan a data analytics environment",
-      "Implement and manage a data analytics environment",
-      "Manage the analytics development lifecycle"
+      "Implement security and governance",
+      "Maintain the analytics development lifecycle"
      ]
     ],
     [
-     "Prepare and serve data",
-     "40–45",
+     "Prepare data",
+     "45–50",
      [
-      "Create objects in a lakehouse or warehouse",
-      "Copy data",
+      "Get data",
       "Transform data",
-      "Optimize performance"
+      "Query and analyze data"
      ]
     ],
     [
      "Implement and manage semantic models",
-     "20–25",
+     "25–30",
      [
       "Design and build semantic models",
       "Optimize enterprise-scale semantic models"
-     ]
-    ],
-    [
-     "Explore and analyze data",
-     "20–25",
-     [
-      "Perform exploratory analytics",
-      "Query data by using SQL"
      ]
     ]
    ],
@@ -2143,14 +2131,15 @@
    "skills": [
     [
      "Implement financial management",
-     "35–40",
+     "40–45",
      [
-      "Design and configure the chart of accounts and financial dimensions",
+      "Design and configure the chart of accounts",
       "Configure ledgers and currencies",
       "Implement and manage journals",
       "Implement and manage cash and bank",
       "Perform periodic processes",
-      "Configure, collect, and report taxes"
+      "Configure, collect, and report taxes",
+      "Implement cost management"
      ]
     ],
     [
@@ -2167,7 +2156,7 @@
      "10–15",
      [
       "Implement and manage accounts payable",
-      "Configure expense management"
+      "Configure and use expense management"
      ]
     ],
     [
@@ -2175,8 +2164,7 @@
      "10–15",
      [
       "Implement basic budgeting",
-      "Configure and manage budget controls",
-      "Configure and manage budget planning"
+      "Configure and manage budget controls"
      ]
     ],
     [
@@ -2200,7 +2188,7 @@
     "Role-based"
    ],
    "roles": "Functional Consultant",
-   "retire": null,
+   "retire": "2027-02-01",
    "skills": [
     [
      "Implement product information management",
@@ -2266,7 +2254,7 @@
    "skills": [
     [
      "Plan the architecture and solution design",
-     "5–10",
+     "10–15",
      [
       "Plan for the major components of finance and operations apps",
       "Implement application lifecycle management (ALM)"
@@ -2274,19 +2262,18 @@
     ],
     [
      "Apply developer tools",
-     "5–10",
+     "10–15",
      [
       "Customize finance and operations apps by using Visual Studio",
-      "Manage source code and artifacts by using Microsoft Azure DevOps version control"
+      "Manage source code and artifacts by using Microsoft Azure DevOps and GitHub version control"
      ]
     ],
     [
      "Design and develop AOT elements",
-     "15–20",
+     "10–15",
      [
       "Create and extend UI elements",
-      "Create and extend the data model",
-      "Create classes and extend AOT elements"
+      "Create and extend the data model"
      ]
     ],
     [
@@ -2294,18 +2281,17 @@
      "20–25",
      [
       "Develop X++ code",
-      "Develop object-oriented code",
+      "Develop object-oriented code and implement code extensions",
       "Implement finance and operations app framework functionality",
       "Perform testing"
      ]
     ],
     [
      "Implement reporting",
-     "10–15",
+     "5–10",
      [
       "Select reporting tools in finance and operations apps",
-      "Design, create, and revise Dynamics 365 reports",
-      "Design, create, and revise Dynamics 365 workspaces"
+      "Design, create, and revise Dynamics 365 reports"
      ]
     ],
     [
@@ -2404,44 +2390,43 @@
    "retire": null,
    "skills": [
     [
-     "Describe Business Central",
-     "10–15",
+     "Design Business Central solutions",
+     "5–10",
      [
-      "Describe the Business Central architecture",
-      "Describe Business Central apps"
+      "Assess the Business Central architecture",
+      "Analyze Business Central apps"
      ]
     ],
     [
      "Install, develop, and deploy for Business Central",
      "10–15",
      [
-      "Install and configure a Business Central development environment",
-      "Create, debug, and deploy an extension in Business Central"
+      "Configure and manage a Business Central development environment",
+      "Create, debug, and deploy an extension"
      ]
     ],
     [
-     "Develop by using AL objects",
-     "35–40",
+     "Develop objects by using AL",
+     "30–35",
      [
-      "Build and extend tables and pages in Business Central",
+      "Build and extend tables and pages",
       "Build and extend reports",
-      "Design and create an XMLport",
       "Develop codeunits",
-      "Create entitlement and permission set objects",
-      "Create queries in Business Central"
+      "Create and manage entitlement and permission set objects",
+      "Create and manage queries"
      ]
     ],
     [
-     "Develop by using AL",
+     "Develop user experiences and logic by using AL",
      "15–20",
      [
       "Customize the UI experience, and implement onboarding techniques",
-      "Describe the essential development standards",
-      "Use AL to extend Business Central"
+      "Implement essential development standards",
+      "Extend Business Central by using AL"
      ]
     ],
     [
-     "Work with development tools",
+     "Test and monitor AL code",
      "10–15",
      [
       "Implement semiautomated test processes, and run standard Business Central tests",
@@ -2450,10 +2435,11 @@
     ],
     [
      "Integrate Business Central with other applications",
-     "10–15",
+     "15–20",
      [
-      "Access Representational State Transfer (REST) services from within Business Central",
-      "Implement APIs"
+      "Access external REST services",
+      "Implement APIs by using AL",
+      "Build Copilot capability by using AL"
      ]
     ]
    ],
@@ -2512,57 +2498,6 @@
      [
       "Automate management tasks",
       "Monitor and optimize health"
-     ]
-    ]
-   ],
-   "firstSeen": "2026-10-31"
-  },
-  {
-   "code": "MS-102",
-   "slug": "m365-administrator-expert",
-   "title": "Administrator Expert",
-   "beta": false,
-   "level": "Advanced",
-   "types": [
-    "Role-based"
-   ],
-   "roles": "Administrator",
-   "retire": "2026-11-30",
-   "skills": [
-    [
-     "Deploy and manage a Microsoft 365 tenant",
-     "25–30",
-     [
-      "Implement and manage a Microsoft 365 tenant",
-      "Manage users and groups",
-      "Manage roles and role groups"
-     ]
-    ],
-    [
-     "Implement and manage Microsoft Entra identity and access",
-     "25–30",
-     [
-      "Implement and manage identity synchronization with Microsoft Entra tenant",
-      "Implement and manage authentication",
-      "Implement and manage secure access"
-     ]
-    ],
-    [
-     "Manage security and threats by using Microsoft Defender XDR",
-     "30–35",
-     [
-      "Review and respond to security reports and alerts generated by Microsoft Defender XDR",
-      "Implement and manage email and collaboration protection by using Microsoft Defender for Office 365",
-      "Implement and manage endpoint protection by using Microsoft Defender for Endpoint",
-      "Implement and manage Microsoft Defender for Cloud Apps"
-     ]
-    ],
-    [
-     "Manage compliance by using Microsoft Purview",
-     "10–15",
-     [
-      "Implement Microsoft Purview information protection and data lifecycle management",
-      "Implement Microsoft Purview data loss prevention (DLP)"
      ]
     ]
    ],
@@ -3074,9 +3009,14 @@
  "retirements": {
   "scheduled": [
    {
-    "code": "MS-102",
-    "name": "Administrator Expert",
-    "date": "2026-11-30"
+    "code": "MB-330",
+    "name": "Dynamics 365 Supply Chain Management Functional Consultant Associate",
+    "date": "2027-02-01"
+   },
+   {
+    "code": "AZ-400",
+    "name": "DevOps Engineer Expert",
+    "date": "2027-02-01"
    }
   ],
   "recent": [
@@ -3169,6 +3109,11 @@
     "code": "PL-400",
     "name": "Microsoft Power Platform Developer",
     "date": "2026-10-30"
+   },
+   {
+    "code": "MS-102",
+    "name": "Administrator Expert",
+    "date": "2026-11-30"
    }
   ]
  }
